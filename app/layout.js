@@ -13,14 +13,19 @@ import { getLocale } from "@/lib/i18n/server";
 import { LANGUAGES } from "@/lib/i18n/config";
 
 
+// preload: false on fonts that most pages never use. A non-preloaded font is still
+// downloaded as soon as CSS actually uses it, so nothing changes visually; pages that
+// don't use it simply skip the download. (Geist vars aren't referenced by any CSS today.)
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+  preload: false,
 });
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  preload: false,
 });
 
 

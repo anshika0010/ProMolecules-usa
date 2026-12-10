@@ -27,7 +27,7 @@ export default function ProductClient({ jsonld }) {
 
       <section
         className="relative max-w-[1600px] mx-auto bg-black text-white overflow-hidden bg-cover bg-center bg-no-repeat pt-1"
-        style={{ backgroundImage: "url('/smoke2.gif')" }}
+        style={{ backgroundImage: "url('/smoke2.webp')" }}
       >
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 lg:py-16">
           {/* ── DESKTOP LAYOUT (lg+) ── */}

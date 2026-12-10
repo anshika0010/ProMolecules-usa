@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import Navbar from "@/components/Navbar";
 import { useT, useLocale } from "@/lib/i18n/client";
 
 // ✅ Hydration fix — locale hardcode karo, browser locale use mat karo
@@ -22,7 +21,6 @@ export default function BlogDetailClient({ blog }) {
   if (!blog) {
     return (
       <div className="bg-[#0a0a0a] min-h-screen flex flex-col mt-6">
-        <Navbar />
         <div className="flex flex-col items-center justify-center flex-1 gap-6 mt-32">
           <h1 className="text-5xl font-bold text-red-600 creepster-regular uppercase tracking-widest">
             {t.not_found_title}
@@ -39,7 +37,6 @@ export default function BlogDetailClient({ blog }) {
 
   return (
     <div className="bg-[#0a0a0a] text-[#f0ece4] min-h-screen max-w-7xl mx-auto ">
-      <Navbar />
 
       {/* HERO */}
       <section className="relative w-full h-[60vh]  overflow-hidden">

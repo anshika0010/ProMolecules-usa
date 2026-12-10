@@ -74,13 +74,20 @@
       "safety_heading": "معلومات سلامة مهمة",
       "safety_text": "هذا المنتج مخصّص للبالغين فقط. لا يُنصح به للأطفال أو للنساء الحوامل أو المرضعات."
     },
+ 
     "tape_text": {
       "item_1": "Father of Insane",
-      "item_2": "تحذير",
+      "item_2": "Warning",
       "item_3": "Thermo Nuke XT",
       "item_4": "Warflex",
-      "item_5": "HydraPump"
+      "item_5": "HydraPump",
+         "item_6": "Father of Insane",
+      "item_7": "Warning",
+      "item_8": "Thermo Nuke XT",
+      "item_9": "Warflex",
+      "item_10": "HydraPump"
     }
+    
   },
   "trending_category_section": {
     "heading": "الفئات الرائجة",

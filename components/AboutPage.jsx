@@ -12,9 +12,9 @@ const AboutPage = () => {
   const headings = t.headings || [];
   const socials = t.socials || [];
   return (
-    // NOTE: min-h-screen (not a fixed 50vh) so the section always grows to
-    // fit its content instead of clipping on short/mobile viewports.
-    <section className="relative w-full min-h-screen overflow-hidden">
+    // Small screens: at least 50vh. Desktop (lg+): at least 100vh. min-h (not h) so the
+    // section still grows to fit its content instead of clipping.
+    <section className="relative w-full min-h-[50vh] lg:min-h-screen overflow-hidden">
       {/* Background Image */}
       <Image
         src={t.backgroundImage}
@@ -34,7 +34,7 @@ const AboutPage = () => {
          while still pinning the social row to the bottom on tall/desktop screens. */}
       <div
         className="
-          relative z-10 w-full max-w-7xl mx-auto min-h-screen
+          relative z-10 w-full max-w-7xl mx-auto min-h-[50vh] lg:min-h-screen
           flex flex-col justify-between
           px-4 sm:px-6 lg:px-10
           py-8 sm:py-10 md:py-14
@@ -49,7 +49,7 @@ const AboutPage = () => {
 
           <div className="flex flex-col gap-6 sm:gap-8 md:gap-12 lg:gap-14">
             {headings.map((item, index) => (
-              <div key={index} className="relative group w-full overflow-hidden">
+              <div key={index} className="relative group w-full overflow-hidden py-[5px]">
                 {/* Marquee Hover Strip (desktop hover only, no effect on touch) */}
                 <div className="absolute -top-10 sm:-top-12 md:-top-16 left-0 w-full overflow-hidden opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none hidden md:block">
                   {/* Edge Gradients */}
@@ -91,6 +91,7 @@ const AboutPage = () => {
                     group-hover:text-white
                     group-hover:blur-sm
                     group-hover:opacity-40
+                    
                     "
                   >
                     {item.title}

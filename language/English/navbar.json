@@ -59,7 +59,8 @@
       "button": "COUNTRY",
       "aria_label": "Select your country",
       "search_placeholder": "Search country...",
-      "no_results": "No country found"
+      "no_results": "No country found",
+      "global": "English (Global)"
     }
   }
 }

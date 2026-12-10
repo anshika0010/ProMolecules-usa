@@ -3,7 +3,8 @@ const nextConfig = {
   trailingSlash: true,
 
   images: {
-    unoptimized: true, // optional (keep if you want)
+    // Optimization ON: next/image serves resized AVIF/WebP instead of the original files
+    // (several of which are multi-MB / 4000px+). Needs a Node server (`next start`) or Vercel.
     formats: ["image/avif", "image/webp"],
     remotePatterns: [
       {
@@ -11,7 +12,8 @@ const nextConfig = {
         hostname: "magnus.cost2costsupplement.com",
       },
     ],
-    deviceSizes: [640, 750, 828, 1080, 1200],
+    // Up to 3840 so full-width images stay sharp on large / retina desktop screens.
+    deviceSizes: [640, 750, 828, 1080, 1200, 1920, 2048, 3840],
     minimumCacheTTL: 31536000,
   },
 

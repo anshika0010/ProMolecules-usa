@@ -242,3 +242,10 @@ html[lang="ar"] body * {
   font-family: var(--font-arabic), sans-serif !important;
   letter-spacing: normal !important;
 }
+/* The warning tape is always English brand copy, so it keeps its own font and spacing
+   in every language (more specific than the rule above). */
+html[lang="ar"] body .warning-tape-text,
+html[lang="ar"] body .warning-tape-text * {
+  font-family: var(--font-gloomy), cursive !important;
+  letter-spacing: 0.1em !important;
+}

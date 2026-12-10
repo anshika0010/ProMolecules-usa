@@ -1,24 +1,28 @@
 "use client";
 import Image from "next/image";
 import { useT } from "@/lib/i18n/client";
+import englishHome from "@/language/English/home.json";
+
+// Tape text is brand copy: always show the global (English) version, whatever the country/language.
+const TAPE_ITEMS = Object.values(englishHome.warning_tape_section?.tape_text || {});
 
 export default function WarningTape() {
   const t = useT("home").warning_tape_section || {};
-  const items = Object.values(t.tape_text || {});
+  const items = TAPE_ITEMS;
   return (
 <section className="relative min-h-[320px] sm:min-h-[600px] lg:min-h-[530px] max-w-9xl mx-auto bg-black overflow-hidden">
 
   {/* ================= MOBILE UI ================= */}
-  <div className="md:hidden flex flex-col px-4 py-2 space-y-8">
+  <div className="md:hidden flex flex-col px-3 md:px-4 py-2 space-y-8">
 
 
 
     {/* Tape */}
-    <div className="rotate-[-5deg]">
+    <div className="relative left-1/2 w-100 md:w-[150vw] -translate-x-1/2 rotate-[-5deg] md:mt-0 mt-2">
       <Tape items={items} />
     </div>
 
-    <div className="rotate-[5deg]">
+    <div className="relative left-1/2 w-100 md:w-[150vw] -translate-x-1/2 rotate-[5deg] md:mt-0 mt-1">
       <Tape items={items} reverse />
     </div>
 
@@ -58,11 +62,11 @@ export default function WarningTape() {
     </div>
 
     {/* Tapes */}
-    <div className="absolute right-0 top-[30%] w-[130%] rotate-[-5deg]">
+    <div className="absolute left-1/2 top-[30%] w-[150%] -translate-x-1/2 rotate-[-5deg]">
       <Tape items={items} />
     </div>
 
-    <div className="absolute right-0 top-[50%] w-[130%] rotate-[5deg]">
+    <div className="absolute left-1/2 top-[50%] w-[150%] -translate-x-1/2 rotate-[5deg]">
       <Tape items={items} reverse />
     </div>
 
@@ -74,7 +78,10 @@ export default function WarningTape() {
 /* Tape Component */
 function Tape({ items, reverse = false }) {
   return (
+    // dir="ltr": the marquee math assumes the text starts at the left edge. On RTL sites
+    // (Arabic, Farsi) it would start at the right and leave empty tape behind as it scrolls.
     <div
+      dir="ltr"
       className="
         relative 
         h-14 sm:h-16 lg:h-20 
@@ -95,8 +102,8 @@ function Tape({ items, reverse = false }) {
         text-xs sm:text-sm lg:text-base
         ${
           reverse
-            ? "animate-[marquee_18s_linear_infinite_reverse]"
-            : "animate-[marquee_18s_linear_infinite]"
+            ? "animate-[marquee_72s_linear_infinite_reverse]"
+            : "animate-[marquee_72s_linear_infinite]"
         }`}
       >
         <TapeText items={items} />
@@ -106,10 +113,15 @@ function Tape({ items, reverse = false }) {
   );
 }
 
+// Each half of the marquee must be wider than the tape itself (desktop tape is 150% of the
+// viewport), otherwise the end of the text scrolls into view and the tape looks empty.
+const TAPE_REPEAT = 8;
+
 function TapeText({ items }) {
+  const repeated = Array.from({ length: TAPE_REPEAT }, () => items).flat();
   return (
-    <div className="flex creepster-regular text-base sm:text-lg lg:text-2xl font-bold gap-8 sm:gap-12 lg:gap-16 px-6 sm:px-8 lg:px-10">
-      {[...items, ...items].map((item, i) => (
+    <div aria-hidden="true" className="warning-tape-text flex shrink-0 creepster-regular text-base sm:text-lg lg:text-2xl font-bold gap-8 sm:gap-12 lg:gap-16 px-6 sm:px-8 lg:px-10">
+      {repeated.map((item, i) => (
         <span key={i}>{item}</span>
       ))}
     </div>

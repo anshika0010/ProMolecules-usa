@@ -68,20 +68,6 @@ export default async function sitemap() {
       changeFrequency: "monthly",
     },
 
-   
-
-    {
-      path: "/domestic/",
-      priority: 0.8,
-      changeFrequency: "weekly",
-    },
-
-    {
-      path: "/international/",
-      priority: 0.8,
-      changeFrequency: "weekly",
-    },
-
     {
       path: "/merch/",
       priority: 0.8,

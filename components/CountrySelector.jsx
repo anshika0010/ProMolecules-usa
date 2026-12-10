@@ -47,17 +47,18 @@ export default function CountrySelector({ fullWidth = false, onSelect }) {
     window.dispatchEvent(new CustomEvent("countrychange", { detail: country }));
     onSelect?.(country);
 
-    // Redirect to the country subdomain, keeping the current page path
-    const target = countryUrl(country.code, window.location);
+    // Redirect to the country subdomain (or the main English site), keeping the current page path
+    const target = countryUrl(country?.code ?? null, window.location);
     if (window.location.hostname !== new URL(target).hostname) {
       const { pathname, search, hash } = window.location;
       window.location.href = `${target}${pathname}${search}${hash}`;
     }
   };
 
-  const filtered = COUNTRIES.filter((c) =>
-    c.name.toLowerCase().includes(query.trim().toLowerCase())
-  );
+  const q = query.trim().toLowerCase();
+  const filtered = COUNTRIES.filter((c) => c.name.toLowerCase().includes(q));
+  const globalLabel = t.global || "English (Global)";
+  const showGlobal = !q || globalLabel.toLowerCase().includes(q) || "english".includes(q);
 
   return (
     <div ref={ref} className={`relative ${fullWidth ? "w-full" : ""}`}>
@@ -105,7 +106,23 @@ export default function CountrySelector({ fullWidth = false, onSelect }) {
           </div>
 
           <ul role="listbox" className={`${fullWidth ? "max-h-56" : "max-h-72"} overflow-y-auto py-1`}>
-            {filtered.length === 0 && (
+            {showGlobal && (
+              <li role="option" aria-selected={!selected}>
+                <button
+                  type="button"
+                  onClick={() => handleSelect(null)}
+                  className={`w-full flex items-center justify-between gap-3 px-4 py-2.5 text-sm text-start transition-colors
+                    ${!selected ? "bg-red-500/15 text-red-400" : "text-white/80 hover:bg-white/5 hover:text-white"}`}
+                >
+                  <span className="flex items-center gap-3">
+                    <Globe size={16} />
+                    {globalLabel}
+                  </span>
+                  {!selected && <Check size={14} />}
+                </button>
+              </li>
+            )}
+            {filtered.length === 0 && !showGlobal && (
               <li className="px-4 py-3 text-sm text-white/50">{t.no_results}</li>
             )}
             {filtered.map((c) => {

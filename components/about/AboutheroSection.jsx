@@ -69,7 +69,7 @@ export default function ContactheroSection() {
 
 
 {/* CTA SECTION */}
-<section className="bg-black py-10 sm:py-14 md:py-16 px-4 border-t border-gray-800">
+<section className="bg-black py-10 sm:py-12 px-4 border-t border-gray-800">
   <div className="max-w-7xl mx-auto flex flex-col items-center justify-center text-center">
     <h2 className="creepster-regular uppercase 
       text-4xl

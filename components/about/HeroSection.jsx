@@ -29,10 +29,13 @@ export default function HeroSection() {
       </div>
 
       {/* Bottom Right Text */}
+      {/* Text block keeps a gap from both screen edges that grows with screen size.
+          ml-auto keeps it pushed to the right when max-w makes it narrower than the screen. */}
       <div
-        className="absolute bottom-6  sm:bottom-8 sm:right-8 md:bottom-16  
-                      max-w-xs sm:max-w-md md:max-w-3xl lg:max-w-5xl 
-                      z-20 text-right sm:px-0"
+        className="absolute z-20 text-right
+                      bottom-6 sm:bottom-8 md:bottom-16
+                      left-4 right-4 sm:left-8 sm:right-8 md:left-12 md:right-12 lg:right-16 ml-auto
+                      sm:max-w-md md:max-w-3xl lg:max-w-5xl"
       >
         <h1
           className="creepster-regular 

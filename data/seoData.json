@@ -246,107 +246,7 @@
     ]
   }
 },
-"domestic": {
-  "title": "Promolecules Distributor Login | Wholesale Supplements Portal",
-  "description": "Login to Promolecules distributor portal for wholesale supplement pricing, bulk orders, and fast logistics support. Partner with a premium performance nutrition brand.",
-  "canonical": "https://www.promolecules.com/domestic/",
-  "og": {
-    "title": "Promolecules Distributor Login | Wholesale Portal",
-    "type": "website",
-    "image": "https://www.promolecules.com/promolecules-logo.webp",
-    "locale": "AE-DU",
-    "site_name": "Promolecules",
-    "description": "Access the Promolecules distributor portal. Get bulk pricing, reliable supply, and premium supplement products for your business.",
-    "url": "https://www.promolecules.com/domestic/"
-  },
-  "author": "Promolecules",
-  "geo": {
-    "region": "AE-DU",
-    "placename": "Dubai"
-  },
-  "language": "en",
-  "robots": "index,follow",
-  "twitter": {
-    "card": "summary_large_image",
-    "site": "Promolecules",
-    "title": "Promolecules Distributor Login | Wholesale Supplements Portal",
-    "description": "Login to access wholesale pricing, bulk orders, and premium supplement supply with Promolecules.",
-    "image": "https://www.promolecules.com/promolecules-logo.webp"
-  },
-  "ldjson": {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Promolecules",
-    "url": "https://www.promolecules.com/domestic/",
-    "logo": "https://www.promolecules.com/promolecules-logo.webp",
-    "sameAs": [
-      "https://www.instagram.com/promolecules/",
-      "https://www.threads.com/@promolecules",
-      "https://x.com/promolecules",
-      "https://in.pinterest.com/promolecules/",
-      "https://www.youtube.com/@Promolecules",
-      "https://www.facebook.com/promolecules.official"
-    ],
-    "contactPoint": [
-      {
-        "@type": "ContactPoint",
-        "contactType": "customer service",
-        "email": "contact@promolecules.com"
-      }
-    ]
-  }
-},
 
-"international": {
-  "title": "Buy Premium Supplements Internationally | Promolecules Global Shipping",
-  "description": "Shop high-quality pre-workout & fat burners & more at Promolecules International. Fast, reliable shipping to Russia, UAE, Saudi Arabia, Qatar, Oman, Kuwait, Bahrain, IRAN, IRAQ & India & beyond.",
-  "canonical": "https://www.promolecules.com/international/",
-  "og": {
-    "title": "Buy Premium Supplements Internationally | Promolecules",
-    "type": "website",
-    "image": "https://www.promolecules.com/promolecules-logo.webp",
-    "locale": "AE-DU",
-    "site_name": "Promolecules",
-    "description": "Shop premium pre-workout, fat burners & supplements with fast global delivery. Available in UAE, Saudi Arabia, Qatar, India & more.",
-    "url": "https://www.promolecules.com/international/"
-  },
-  "author": "Promolecules",
-  "geo": {
-    "region": "AE-DU",
-    "placename": "Dubai"
-  },
-  "language": "en",
-  "robots": "index,follow",
-  "twitter": {
-    "card": "summary_large_image",
-    "site": "Promolecules",
-    "title": "Buy Premium Supplements Internationally | Promolecules",
-    "description": "Premium pre-workout & fat burners with fast global shipping. Shop Promolecules today.",
-    "image": "https://www.promolecules.com/promolecules-logo.webp"
-  },
-  "ldjson": {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Promolecules",
-    "url": "https://www.promolecules.com/international/",
-    "logo": "https://www.promolecules.com/promolecules-logo.webp",
-    "sameAs": [
-      "https://www.instagram.com/promolecules/",
-      "https://www.threads.com/@promolecules",
-      "https://x.com/promolecules",
-      "https://in.pinterest.com/promolecules/",
-      "https://www.youtube.com/@Promolecules",
-      "https://www.facebook.com/promolecules.official"
-    ],
-    "contactPoint": [
-      {
-        "@type": "ContactPoint",
-        "contactType": "customer service",
-        "email": "contact@promolecules.com"
-      }
-    ]
-  }
-},
 
 "product": {
   "title": "Best Pre Workout, Fat Burner & Muscle Builder | Promolecules",
@@ -398,6 +298,7 @@
     ]
   }
 },
+
 "blog": {
   "title": "Promolecules Blog | Fitness Tips, Pre-Workout & Supplement Guides",
   "description": "Discover expert fitness tips, pre-workout guides, fat loss strategies, and supplement insights on the Promolecules blog to boost energy, performance, and results.",
@@ -448,6 +349,7 @@
     ]
   }
 },
+
 "merch": {
   "title": "Buy Gym Wear & Accessories Online | Promolecules Merch",
   "description": "Shop Promolecules premium gym wear & fitness accessories. High-performance merch designed for athletes. Upgrade your workout style today.",
@@ -498,6 +400,8 @@
     ]
   }
 },
+
+
 "shop": {
   "title": "High Stim Pre Workout & Fat Burner Supplements | Promolecules",
   "description": "Shop high stim pre workout, fat burners & muscle pump supplements by Promolecules. Designed for extreme energy, strength & peak gym performance. Buy now.",
@@ -548,6 +452,7 @@
     ]
   }
 },
+
 "whoWeAre": {
   "title": "About Promolecules™ | Premium Sports Nutrition & Performance Supplements",
   "description": "Discover Promolecules™, a premium sports nutrition brand engineered for strength, endurance, and peak performance. Designed for serious athletes who demand results.",
@@ -598,6 +503,7 @@
     ]
   }
 },
+
 "whatWeDeliver": {
   "title": "What We Deliver | Promolecules Performance Supplements",
   "description": "Explore performance nutrition by Promolecules. Supplements for muscle growth, strength, endurance & recovery. Designed for serious fitness goals.",
@@ -648,6 +554,7 @@
     ]
   }
 },
+
 "history": {
   "title": "Promolecules History | Premium Performance Supplements Brand",
   "description": "Promolecules was created out of real gym frustration. Designed to deliver powerful, effective formulas for strength, energy, and performance.",
@@ -698,6 +605,7 @@
     ]
   }
 },
+
 "faq": {
   "title": "Promolecules™ FAQ | Pre Workout, Supplements, Shipping & Usage Guide",
   "description": "Got questions about Promolecules high-performance supplements? Learn about pre-workout usage, dosage, shipping, returns & advanced formulas designed for serious athletes.",
@@ -748,6 +656,7 @@
     ]
   }
 },
+
 "merndetailpage": {
   "title": "Insane Skull Gym T-Shirt for Men | Premium Workout Wear | Promolecules",
   "description": "Buy Insane Skull Gym T-Shirt for men by Promolecules. Premium cotton, bold bodybuilding design, perfect for workouts & streetwear. Limited stock – shop now.",

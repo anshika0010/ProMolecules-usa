@@ -27,14 +27,6 @@
       {
         "label": "SOALAN LAZIM",
         "href": "/about/faq/"
-      },
-      {
-        "label": "DOMESTIK",
-        "href": "/domestic"
-      },
-      {
-        "label": "ANTARABANGSA",
-        "href": "/international"
       }
     ],
     "categories": [
@@ -100,8 +92,6 @@
       "/product",
       "/blog",
       "/about/faq/",
-      "/domestic",
-      "/international",
       "/high-stim-pre-workout/",
       "https://www.fatherofinsane.com/",
       "/hydrapump-liquid-glycerol-pre-workout-supplement/",

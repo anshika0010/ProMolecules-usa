@@ -8,6 +8,12 @@ import Highlight from "@/lib/i18n/Highlight";
 
 export default function FAQClient({ jsonld }) {
   const t = useT("about").faqSection?.faqHero || {};
+  // "FAQ" is a short decorative word, but some translations are long phrases
+  // (e.g. Russian), so long titles get a smaller scale to avoid wrapping into huge blocks.
+  const shortTitle = (t.faqTitle || "").length <= 4;
+  const faqTitleSize = shortTitle
+    ? "text-7xl sm:text-8xl md:text-[140px] lg:text-[200px] leading-none"
+    : "text-4xl sm:text-5xl md:text-6xl lg:text-7xl leading-normal";
   return (
     <>
       {jsonld && (
@@ -26,8 +32,10 @@ export default function FAQClient({ jsonld }) {
         />
 
         {/* Content */}
-        <div className="relative z-10 px-6 md:px-6 py-3 max-w-9xl mx-auto flex flex-col justify-center min-h-[50vh] lg:min-h-[100vh]">
-          <div className="grid md:grid-cols-2 gap-10 items-center">
+        {/* Intro and FAQ title are both in normal flow (no absolute positioning), so they
+            can never overlap: the intro is centred vertically, the FAQ block sits below it. */}
+        <div className="relative z-10 px-6 py-6 max-w-9xl mx-auto flex flex-col gap-8 md:gap-6 min-h-[50vh] lg:min-h-[100vh]">
+          <div className="grid md:grid-cols-2 gap-10 items-center my-auto">
             {/* LEFT CONTENT */}
             <div>
               <h1 className="text-2xl md:text-4xl lg:text-5xl creepster-regular">
@@ -41,13 +49,11 @@ export default function FAQClient({ jsonld }) {
           </div>
 
           {/* Bottom FAQ Subtitle */}
-          <div className="mt-10 md:mt-0 md:absolute bottom-6 end-16 text-end">
-            <div className="relative flex justify-center md:justify-end sm:justify-center">
-              <h3 className="text-[200px] md:text-[160px] lg:text-[200px] creepster-regular text-red-600 opacity-90 leading-none">
-                {t.faqTitle}
-              </h3>
-            </div>
-            <h3 className="text-md md:text-4xl anton-regular font-bold uppercase">
+          <div className="self-end text-end md:pe-10 max-w-full md:max-w-[60%]">
+            <h3 className={`${faqTitleSize} creepster-regular text-red-600 opacity-90 break-words`}>
+              {t.faqTitle}
+            </h3>
+            <h3 className="mt-4 md:mt-5 text-base md:text-4xl anton-regular font-bold uppercase">
               {t.faqSubtitle}
             </h3>
             <p className="text-gray-400 text-xs lg:text-md font-bold anton-regular uppercase tracking-wide">

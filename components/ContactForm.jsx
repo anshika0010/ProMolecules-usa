@@ -110,14 +110,15 @@ const handleSubmit = async (e) => {
 };
 
   return (
-    <section className="max-w-7xl mx-auto min-h-[280px] sm:min-h-[350px] lg:min-h-[530px]  bg-black text-white py-1 sm:py-2 md:py-10 relative">
+    <section className="max-w-7xl mx-auto min-h-[280px] sm:min-h-[350px] lg:min-h-[530px]  bg-black text-white py-1 sm:py-2 md:pt-10 md:pb-4 relative">
       <div
-        className={`max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 transition-all duration-300 ${
+        className={`max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 md:gap-16 transition-all duration-300 ${
           showPopup ? "blur-md pointer-events-none" : ""
         }`}
       >
-        {/* LEFT SIDE (same as yours) */}
-        <div className="space-y-0 mt-[160px]">
+        {/* LEFT SIDE. The 160px top offset lines it up with the form in the two-column
+            layout (md+); on single-column mobile it only created a big blank gap. */}
+        <div className="space-y-0 mt-6 md:mt-[160px]">
         
         <p className="flex justify-center md:justify-end text-4xl md:text-9xl anton-regularnew leading-tight font-bold uppercase">
   {left.heading?.[0]}

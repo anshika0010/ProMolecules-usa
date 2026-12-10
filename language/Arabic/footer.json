@@ -12,9 +12,7 @@
       { "label": "تواصل معنا", "href": "/contact-us" },
       { "label": "المنتجات", "href": "/product" },
       { "label": "المدونة", "href": "/blog" },
-      { "label": "الأسئلة الشائعة", "href": "/about/faq/" },
-      { "label": "محلي", "href": "/domestic" },
-      { "label": "دولي", "href": "/international" }
+      { "label": "الأسئلة الشائعة", "href": "/about/faq/" }
     ],
     "categories": [
       { "label": "مكملات ما قبل التمرين", "href": "/high-stim-pre-workout/" },
@@ -38,7 +36,6 @@
     "brand_text": "PROMOLECULES",
     "trademark": "TM",
     "copyright": "©2026 PROMOLECULES™ جميع الحقوق محفوظة.",
-  
     "scroll_to_top_aria_label": "العودة إلى الأعلى"
   }
 }

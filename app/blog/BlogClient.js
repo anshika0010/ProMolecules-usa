@@ -3,7 +3,6 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import Navbar from "@/components/Navbar";
 import { useT, useLocale } from "@/lib/i18n/client";
 
 function formatDate(dateStr, locale) {
@@ -73,7 +72,6 @@ export default function BlogClient({ blogs = [] }) {
 
   return (
     <div className="bg-black text-[#f0ece4] min-h-screen">
-      <Navbar />
 
       {/* HERO */}
       <section className="relative w-full min-h-[50vh] lg:min-h-screen overflow-hidden text-white">

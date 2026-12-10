@@ -27,14 +27,6 @@
       {
         "label": "FAQ",
         "href": "/about/faq/"
-      },
-      {
-        "label": "NATIONAL",
-        "href": "/domestic"
-      },
-      {
-        "label": "INTERNATIONAL",
-        "href": "/international"
       }
     ],
     "categories": [
@@ -100,8 +92,6 @@
       "/product",
       "/blog",
       "/about/faq/",
-      "/domestic",
-      "/international",
       "/high-stim-pre-workout/",
       "https://www.fatherofinsane.com/",
       "/hydrapump-liquid-glycerol-pre-workout-supplement/",

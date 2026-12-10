@@ -1,10 +1,37 @@
 "use client";
+import { useEffect, useRef, useState } from "react";
 import { useT } from "@/lib/i18n/client";
 
 export default function VideoHeroSection() {
   const t = useT("home");
+  const sectionRef = useRef(null);
+  // The video is ~33MB. Only attach its source when the section gets close to the
+  // viewport, so it doesn't compete with the hero images on first load.
+  const [load, setLoad] = useState(false);
+
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+    if (!("IntersectionObserver" in window)) {
+      setLoad(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setLoad(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "600px 0px" }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <section
+      ref={sectionRef}
       className="
         relative
         w-full
@@ -25,9 +52,9 @@ export default function VideoHeroSection() {
         muted
         loop
         playsInline
-        preload="auto"
+        preload={load ? "auto" : "none"}
+        src={load ? "/video.mp4" : undefined}
       >
-        <source src="/video.mp4" type="video/mp4" />
         {t.video_hero_alt}
       </video>
 
