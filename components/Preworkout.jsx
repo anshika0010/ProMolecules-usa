@@ -434,7 +434,7 @@ export default function Preworkout() {
             </div>
 
             <Link
-              href="/shop"
+              href="/product"
               className="bg-red-600 hover:bg-red-500 text-white font-black text-xs px-6 py-3 uppercase tracking-[0.15em] transition-all duration-300 hover:scale-105 flex-shrink-0"
             >
               Explore Products →

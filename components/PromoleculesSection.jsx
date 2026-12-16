@@ -240,7 +240,7 @@ export default function PromoleculesSection() {
           <h3 className="font-black uppercase tracking-tighter text-3xl sm:text-4xl max-w-md leading-[0.95]">
             {t.footerHeading}
           </h3>
-          <Link href={"/shop"}>
+          <Link href={"/product"}>
           <button className="bg-black text-white font-bold uppercase text-sm tracking-wide px-8 py-4 hover:bg-white hover:text-black transition-colors shrink-0">
             {t.footerButton}
           </button>

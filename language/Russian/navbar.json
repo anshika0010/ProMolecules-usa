@@ -7,7 +7,7 @@
       },
       {
         "label": "Магазин",
-        "href": "/shop"
+        "href": "/product"
       },
       {
         "label": "О нас",
@@ -45,7 +45,7 @@
       "technical_code": "Оставьте компоненты React/Next.js, хуки, Framer Motion, иконки, состояния, обработчики событий, поведение прокрутки, CSS-классы и SearchModal без изменений. Переводите только статический текст, видимый пользователям.",
       "routes": [
         "/",
-        "/shop",
+        "/product",
         "/about",
         "/blog",
         "/contact-us"

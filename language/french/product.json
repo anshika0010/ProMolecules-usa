@@ -20,6 +20,10 @@
     {
       "value": "MUSCLE HYDRATION",
       "label": "Hydratation musculaire"
+    },
+    {
+      "value": "CREATINE",
+      "label": "Créatine"
     }
   ],
   "search": "Rechercher...",

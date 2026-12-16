@@ -2005,6 +2005,379 @@
           "des": "L'un des meilleurs compléments thermogéniques que j'aie utilisés."
         }
       ]
+    },
+    {
+      "id": 6,
+      "slug": "creatine-monohydrate",
+      "name": "Créatine Monohydrate",
+      "category": "CREATINE",
+      "title": "Promolecules Créatine Monohydrate Micronisée 100 % Pure | 5 g par Portion | 64 Portions | 320 g | Sans Arôme",
+      "description": "Passez au niveau supérieur dans votre entraînement avec la Créatine Monohydrate Micronisée 100 % Pure de Promolecules. Élaborée avec une formule à ingrédient unique, elle apporte 5 g de créatine micronisée par portion pour soutenir la force musculaire, la puissance et les performances physiques. Sans arôme et facile à mélanger avec votre boisson préférée, elle constitue un complément simple à votre routine quotidienne de fitness.",
+      "seo": {
+        "title": "Créatine Monohydrate Promolecules 320 g | 64 Portions",
+        "description": "Achetez la Créatine Monohydrate Micronisée 100 % Pure de Promolecules. Profitez de 5 g par portion, de 64 portions et d'une formule sans arôme à ingrédient unique pour votre routine fitness.",
+        "canonical": "https://www.promolecules.com/product/creatine-monohydrate/",
+        "og": {
+          "title": "Créatine Monohydrate Promolecules 320 g | 64 Portions",
+          "type": "website",
+          "image": "https://www.promolecules.com/logo.webp",
+          "locale": "AE-DU",
+          "site_name": "Promolecules",
+          "description": "Créatine Monohydrate Micronisée 100 % Pure avec 5 g par portion. 64 portions, sans arôme et sans ingrédients ajoutés.",
+          "url": "https://www.promolecules.com/product/creatine-monohydrate/"
+        },
+        "author": "Promolecules",
+        "geo": {
+          "region": "AE-DU",
+          "placename": "Dubaï"
+        },
+        "language": "fr",
+        "robots": "index,follow",
+        "twitter": {
+          "card": "summary_large_image",
+          "site": "Promolecules",
+          "title": "Créatine Monohydrate Promolecules 320 g | 64 Portions",
+          "description": "Créatine Monohydrate Micronisée 100 % Pure avec 5 g par portion. 64 portions, sans arôme et sans ingrédients ajoutés.",
+          "image": "https://www.promolecules.com/logo.webp"
+        },
+        "ldjson": {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Promolecules",
+          "url": "https://www.promolecules.com/",
+          "logo": "https://www.promolecules.com/logo.webp",
+          "sameAs": [
+            "https://www.instagram.com/promolecules/",
+            "https://www.threads.com/@promolecules",
+            "https://x.com/promolecules",
+            "https://in.pinterest.com/promolecules/",
+            "https://www.youtube.com/@Promolecules",
+            "https://www.facebook.com/promolecules.official"
+          ],
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "contactType": "service client",
+              "email": "contact@promolecules.com"
+            }
+          ]
+        }
+      },
+      "variants": [
+        {
+          "flavour": "Sans arôme",
+          "size": "320 g",
+          "price": 20,
+          "image": "/Promolecules/creatine/front.webp"
+        }
+      ],
+      "discounted": 0,
+      "images": [
+        "/Promolecules/creatine/front.webp",
+        "/Promolecules/creatine/back.webp",
+        "/Promolecules/creatine/creatine 1.webp",
+        "/Promolecules/creatine/creatine 2.webp",
+        "/Promolecules/creatine/creatine 3.webp",
+        "/Promolecules/creatine/creatine 5.webp"
+      ],
+      "featuredimg": "/Promolecules/creatine/front.webp",
+      "servings": [
+        {
+          "size": "320 g (64 Portions)",
+          "price": 20
+        }
+      ],
+      "keyBenefits": [
+        "Contribue au maintien de la force musculaire",
+        "Aide à améliorer la puissance physique",
+        "Soutient les performances lors d'exercices de haute intensité",
+        "Apporte 5 g de créatine pure par portion",
+        "Formule micronisée pour un mélange facile",
+        "Soutient les performances lors des entraînements quotidiens"
+      ],
+      "whychooseus": [
+        "Créatine Monohydrate 100 % Pure",
+        "Formule à ingrédient unique",
+        "5 g de créatine par portion",
+        "Formule en poudre micronisée",
+        "Sans ingrédients ajoutés",
+        "64 portions pratiques par paquet"
+      ],
+      "howToUse": "Mélangez une portion de 5 g avec de l'eau ou votre boisson préférée. Remuez ou secouez bien et consommez immédiatement. Suivez les instructions d'utilisation recommandées sur l'emballage du produit.",
+      "whatToAvoid": [
+        "Ne dépassez pas la dose recommandée.",
+        "Ne pas utiliser en cas d'allergie ou de sensibilité à l'un des ingrédients.",
+        "Consultez un professionnel de santé en cas de grossesse ou d'allaitement.",
+        "Consultez un professionnel de santé si vous prenez des médicaments ou souffrez d'une maladie préexistante, notamment de problèmes rénaux.",
+        "Tenir hors de portée des enfants.",
+        "Conserver dans un endroit frais et sec, à l'abri de la chaleur et de la lumière directe du soleil.",
+        "Refermez soigneusement le sachet après chaque utilisation.",
+        "Ne pas consommer si le sceau de sécurité du produit est endommagé."
+      ],
+      "whoShouldUse": [
+        "Adultes en bonne santé âgés de 18 ans et plus",
+        "Passionnés de musculation",
+        "Athlètes et professionnels du sport",
+        "Personnes pratiquant la musculation et les exercices de résistance",
+        "Haltérophiles et pratiquants de powerlifting",
+        "Débutants en fitness",
+        "Personnes pratiquant des exercices de haute intensité",
+        "Personnes actives souhaitant soutenir leur force et leur puissance musculaires"
+      ],
+      "safetyInformation": [
+        "Destiné aux adultes en bonne santé âgés de 18 ans et plus.",
+        "Consultez un professionnel de santé avant utilisation en cas de grossesse, d'allaitement, de prise de médicaments ou de maladie préexistante, notamment de problèmes rénaux.",
+        "Utilisez uniquement selon les instructions et respectez la dose recommandée.",
+        "Arrêtez l'utilisation en cas de réaction indésirable.",
+        "Tenir hors de portée des enfants.",
+        "Conserver dans un endroit frais et sec, à l'abri de la chaleur et de la lumière directe du soleil.",
+        "Refermez soigneusement le sachet après chaque utilisation.",
+        "Utilisez toujours un ustensile propre et sec.",
+        "Ne pas consommer si le sceau de sécurité du produit est endommagé."
+      ],
+      "faqs": [
+        {
+          "question": "Qu'est-ce que la Créatine Monohydrate Promolecules ?",
+          "answer": "La Créatine Monohydrate Promolecules est un complément de créatine micronisée 100 % pure, conçu pour soutenir la force musculaire, la puissance et les performances physiques pendant l'entraînement."
+        },
+        {
+          "question": "Quelle quantité de créatine contient chaque portion ?",
+          "answer": "Chaque portion apporte 5 g (5 000 mg) de créatine monohydrate micronisée."
+        },
+        {
+          "question": "Combien de portions contient un paquet ?",
+          "answer": "Chaque sachet de 320 g contient 64 portions de 5 g chacune."
+        },
+        {
+          "question": "La Créatine Promolecules est-elle aromatisée ?",
+          "answer": "Non. Elle possède une formule sans arôme, facile à mélanger avec de l'eau ou votre boisson préférée."
+        },
+        {
+          "question": "Ce produit contient-il des ingrédients supplémentaires ?",
+          "answer": "Non. Il possède une formule à ingrédient unique contenant 100 % de créatine monohydrate micronisée, sans ingrédients ajoutés."
+        },
+        {
+          "question": "Comment dois-je consommer la Créatine Promolecules ?",
+          "answer": "Mélangez une portion de 5 g avec de l'eau ou votre boisson préférée. Remuez ou secouez bien et consommez immédiatement. Suivez les instructions recommandées sur l'emballage du produit."
+        },
+        {
+          "question": "Les débutants peuvent-ils utiliser la créatine ?",
+          "answer": "Oui. Les adultes en bonne santé âgés de 18 ans et plus qui débutent dans le fitness peuvent intégrer la créatine à leur routine nutritionnelle, à condition de respecter les instructions de consommation recommandées."
+        },
+        {
+          "question": "Puis-je prendre de la créatine les jours de repos ?",
+          "answer": "Oui. La créatine peut être consommée régulièrement les jours d'entraînement comme les jours de repos, dans le cadre d'une routine de supplémentation quotidienne."
+        },
+        {
+          "question": "Quel est le meilleur moment pour prendre de la créatine ?",
+          "answer": "La créatine peut être prise à un moment pratique adapté à votre routine quotidienne. Une consommation régulière chaque jour est plus importante qu'un horaire précis."
+        },
+        {
+          "question": "La créatine aide-t-elle à soutenir la force musculaire ?",
+          "answer": "La supplémentation en créatine peut contribuer à soutenir la force et la puissance musculaires, notamment lors d'exercices répétés de haute intensité."
+        },
+        {
+          "question": "Ai-je besoin d'une phase de charge ?",
+          "answer": "Non. Une phase de charge n'est pas indispensable. Vous pouvez suivre une routine quotidienne régulière de 5 g."
+        },
+        {
+          "question": "Comment dois-je conserver le produit ?",
+          "answer": "Conservez le produit dans un endroit frais et sec, à l'abri de la chaleur et de la lumière directe du soleil. Refermez soigneusement le sachet après chaque utilisation."
+        }
+      ],
+      "reviews": [
+        {
+          "id": 1,
+          "name": "David Coleman",
+          "country": "États-Unis",
+          "des": "Facile à mélanger et pratique à intégrer dans ma routine fitness quotidienne. Une formule de créatine simple."
+        },
+        {
+          "id": 2,
+          "name": "Rajat Malhotra",
+          "country": "Inde",
+          "des": "J'aime la formule sans arôme. Elle se mélange facilement avec de l'eau et s'intègre parfaitement à ma routine d'entraînement."
+        },
+        {
+          "id": 3,
+          "name": "Luis Martinez",
+          "country": "Espagne",
+          "des": "Un complément de créatine simple, sans ingrédients inutiles. Exactement le type de formule que je préfère."
+        },
+        {
+          "id": 4,
+          "name": "Mohit Yadav",
+          "country": "Inde",
+          "des": "La portion de 5 g rend la supplémentation quotidienne simple et pratique."
+        },
+        {
+          "id": 5,
+          "name": "Alex Grant",
+          "country": "Royaume-Uni",
+          "des": "Sans arôme et facile à mélanger avec mon shake après l'entraînement. Une bonne option pour une utilisation quotidienne."
+        },
+        {
+          "id": 6,
+          "name": "Rahul Patil",
+          "country": "Inde",
+          "des": "J'apprécie la formule à ingrédient unique. Sans arômes ajoutés ni ingrédients superflus."
+        },
+        {
+          "id": 7,
+          "name": "Daniel Perez",
+          "country": "Mexique",
+          "des": "Un emballage pratique et une routine de consommation simple. Facile à utiliser régulièrement."
+        },
+        {
+          "id": 8,
+          "name": "Siddharth Jain",
+          "country": "Inde",
+          "des": "Un bon complément à ma routine nutritionnelle pour la musculation. La poudre sans arôme est polyvalente."
+        },
+        {
+          "id": 9,
+          "name": "Omar Ali",
+          "country": "Émirats arabes unis",
+          "des": "J'aime le fait que chaque portion apporte 5 g de créatine pure. Simple et efficace."
+        },
+        {
+          "id": 10,
+          "name": "Chris Walker",
+          "country": "États-Unis",
+          "des": "La poudre micronisée est pratique à mélanger avec ma boisson préférée."
+        },
+        {
+          "id": 11,
+          "name": "Kunal Thakur",
+          "country": "Inde",
+          "des": "Un format idéal pour une utilisation quotidienne. Le paquet de 320 g offre un bon nombre de portions."
+        },
+        {
+          "id": 12,
+          "name": "Victor Santos",
+          "country": "Brésil",
+          "des": "Je préfère les compléments sans arôme, et celui-ci s'intègre parfaitement à ma routine nutritionnelle quotidienne."
+        },
+        {
+          "id": 13,
+          "name": "James Porter",
+          "country": "Royaume-Uni",
+          "des": "Pas de formule compliquée, juste de la créatine monohydrate micronisée. Exactement ce que je recherchais."
+        },
+        {
+          "id": 14,
+          "name": "Rohit Das",
+          "country": "Inde",
+          "des": "Facile à doser et pratique à prendre chaque jour. S'adapte parfaitement à mon programme d'entraînement."
+        },
+        {
+          "id": 15,
+          "name": "Carlos Rivera",
+          "country": "Mexique",
+          "des": "Le goût neutre permet de l'ajouter facilement à de l'eau ou à un shake protéiné."
+        },
+        {
+          "id": 16,
+          "name": "Ahmed Farooq",
+          "country": "Émirats arabes unis",
+          "des": "Une option de créatine simple pour ma routine régulière à la salle de sport. J'aime la composition épurée."
+        },
+        {
+          "id": 17,
+          "name": "Aditya Menon",
+          "country": "Inde",
+          "des": "La portion de 5 g est pratique et la formule sans arôme m'offre davantage de flexibilité."
+        },
+        {
+          "id": 18,
+          "name": "Mark Lewis",
+          "country": "Canada",
+          "des": "Un bon format de créatine pour une utilisation quotidienne. Facile à intégrer dans mon programme nutritionnel sportif."
+        },
+        {
+          "id": 19,
+          "name": "Rahul Sinha",
+          "country": "Inde",
+          "des": "J'aime la simplicité d'un seul ingrédient et d'une portion clairement définie."
+        },
+        {
+          "id": 20,
+          "name": "Jake Turner",
+          "country": "Australie",
+          "des": "Un paquet pratique de 320 g avec 64 portions. Une option adaptée à une utilisation quotidienne régulière."
+        },
+        {
+          "id": 21,
+          "name": "Arjun Patel",
+          "country": "Inde",
+          "des": "S'intègre parfaitement à ma routine de musculation. La poudre est facile à mélanger."
+        },
+        {
+          "id": 22,
+          "name": "Daniel Costa",
+          "country": "Portugal",
+          "des": "J'apprécie la formule pure de créatine monohydrate sans ingrédients ajoutés."
+        },
+        {
+          "id": 23,
+          "name": "Sahil Gupta",
+          "country": "Inde",
+          "des": "Un complément pratique à ma routine fitness quotidienne. La formule sans arôme est un avantage."
+        },
+        {
+          "id": 24,
+          "name": "George Ivanov",
+          "country": "Bulgarie",
+          "des": "Un produit simple avec une composition claire et une portion pratique."
+        },
+        {
+          "id": 25,
+          "name": "Naveen Kumar",
+          "country": "Inde",
+          "des": "Facile à intégrer dans mon alimentation après l'entraînement. J'apprécie la formule composée à 100 % de créatine."
+        },
+        {
+          "id": 26,
+          "name": "Tom Hughes",
+          "country": "Royaume-Uni",
+          "des": "Micronisée et sans arôme, elle est facile à mélanger avec d'autres boissons."
+        },
+        {
+          "id": 27,
+          "name": "Imran Sheikh",
+          "country": "Pakistan",
+          "des": "Le paquet de 64 portions est pratique pour maintenir une routine de supplémentation régulière."
+        },
+        {
+          "id": 28,
+          "name": "Miguel Lopez",
+          "country": "Espagne",
+          "des": "J'apprécie son approche sans superflu. De la créatine monohydrate pure, sans arômes ajoutés."
+        },
+        {
+          "id": 29,
+          "name": "Akash Sharma",
+          "country": "Inde",
+          "des": "Un complément de créatine pratique pour toute personne suivant une routine régulière de musculation."
+        },
+        {
+          "id": 30,
+          "name": "Kevin Hall",
+          "country": "États-Unis",
+          "des": "Une formule simple, une portion pratique et une poudre polyvalente sans arôme. Un bon complément à ma routine quotidienne."
+        }
+      ],
+      "supplementFacts": {
+        "servingSize": "5 g",
+        "servingsPerContainer": "64",
+        "nutrients": [
+          {
+            "name": "Créatine Monohydrate",
+            "amount": "5 000 mg"
+          }
+        ]
+      },
+      "supplementFactsImage": "/Promolecules/creatine/back.webp"
     }
   ]
 }

@@ -249,10 +249,10 @@ export default function ProductDetail({ product, moreProducts }) {
                   }`}
                 >
                   <div className="pb-4">
-                    {product?.images?.[3] && (
+                    {(product?.supplementFactsImage || product?.images?.[3]) && (
                       <div className="relative w-full rounded-xl overflow-hidden border border-white/10">
                         <Image
-                          src={product.images[3]}
+                          src={product.supplementFactsImage || product.images[3]}
                           alt={t.supplementFacts}
                           width={600}
                           height={800}

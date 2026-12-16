@@ -7,7 +7,7 @@
       },
       {
         "label": "Tienda",
-        "href": "/shop"
+        "href": "/product"
       },
       {
         "label": "Sobre nosotros",
@@ -45,7 +45,7 @@
       "technical_code": "Mantén sin cambios los componentes de React/Next.js, hooks, Framer Motion, iconos, estados, controladores de eventos, comportamiento del desplazamiento, clases CSS y SearchModal. Traduce únicamente el texto estático visible para los usuarios.",
       "routes": [
         "/",
-        "/shop",
+        "/product",
         "/about",
         "/blog",
         "/contact-us"

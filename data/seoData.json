@@ -402,6 +402,31 @@
 },
 
 
+"distributorship": {
+  "title": "Become a Promolecules Distributor | Sports Nutrition Partnership",
+  "description": "Partner with Promolecules™ and bring premium pre-workout, fat burner, hydration and creatine supplements to gyms and supplement stores in your city. Apply to become a distributor.",
+  "canonical": "https://www.promolecules.com/distributorship/",
+  "og": {
+    "title": "Become a Promolecules Distributor",
+    "type": "website",
+    "image": "https://www.promolecules.com/distrubutership-img.webp",
+    "locale": "AE-DU",
+    "site_name": "Promolecules",
+    "description": "Join the Promolecules global partner programme and distribute premium sports nutrition in your region.",
+    "url": "https://www.promolecules.com/distributorship/"
+  },
+  "author": "Promolecules",
+  "language": "en",
+  "robots": "index,follow",
+  "twitter": {
+    "card": "summary_large_image",
+    "site": "Promolecules",
+    "title": "Become a Promolecules Distributor",
+    "description": "Join the Promolecules global partner programme and distribute premium sports nutrition in your region.",
+    "image": "https://www.promolecules.com/distrubutership-img.webp"
+  }
+},
+
 "shop": {
   "title": "High Stim Pre Workout & Fat Burner Supplements | Promolecules",
   "description": "Shop high stim pre workout, fat burners & muscle pump supplements by Promolecules. Designed for extreme energy, strength & peak gym performance. Buy now.",

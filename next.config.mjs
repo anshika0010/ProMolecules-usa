@@ -17,6 +17,14 @@ const nextConfig = {
     minimumCacheTTL: 31536000,
   },
 
+  // The /shop page was removed; send old links to /product.
+  async redirects() {
+    return [
+      { source: "/shop", destination: "/product/", permanent: true },
+      { source: "/shop/:path*", destination: "/product/", permanent: true },
+    ];
+  },
+
   async headers() {
     return [
       {

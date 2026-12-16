@@ -7,7 +7,7 @@
       },
       {
         "label": "Kedai",
-        "href": "/shop"
+        "href": "/product"
       },
       {
         "label": "Tentang Kami",
@@ -45,7 +45,7 @@
       "technical_code": "Kekalkan komponen React/Next.js, hooks, Framer Motion, ikon, state, pengendali acara, tingkah laku skrol, kelas CSS dan SearchModal tanpa sebarang perubahan. Terjemahkan teks statik yang dipaparkan kepada pengguna sahaja.",
       "routes": [
         "/",
-        "/shop",
+        "/product",
         "/about",
         "/blog",
         "/contact-us"

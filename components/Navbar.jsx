@@ -269,7 +269,7 @@ const Navbar = () => {
         {/* Footer */}
         <div className="px-5 sm:px-6 py-4 sm:py-5 border-t border-white/10">
           <Link
-            href="/shop"
+            href="/product"
             onClick={() => setCartOpen(false)}
             className="flex items-center justify-center gap-2 w-full bg-red-600 hover:bg-red-700 text-white font-bold text-xs sm:text-sm tracking-widest uppercase py-3 sm:py-3.5 rounded-full transition-colors duration-200"
           >

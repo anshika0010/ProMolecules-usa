@@ -7,7 +7,7 @@
       },
       {
         "label": "Do‘kon",
-        "href": "/shop"
+        "href": "/product"
       },
       {
         "label": "Biz haqimizda",
@@ -45,7 +45,7 @@
       "technical_code": "React/Next.js komponentlari, hooklar, Framer Motion, ikonlar, holatlar, hodisa ishlov beruvchilari, sahifani aylantirish xatti-harakatlari, CSS klasslari va SearchModal o‘zgartirilmasdan saqlansin. Faqat foydalanuvchilarga ko‘rinadigan statik matnlar tarjima qilinsin.",
       "routes": [
         "/",
-        "/shop",
+        "/product",
         "/about",
         "/blog",
         "/contact-us"

@@ -12,7 +12,8 @@
       { "label": "تواصل معنا", "href": "/contact-us" },
       { "label": "المنتجات", "href": "/product" },
       { "label": "المدونة", "href": "/blog" },
-      { "label": "الأسئلة الشائعة", "href": "/about/faq/" }
+      { "label": "الأسئلة الشائعة", "href": "/about/faq/" },
+      { "label": "الموزعون", "href": "/distributorship" }
     ],
     "categories": [
       { "label": "مكملات ما قبل التمرين", "href": "/high-stim-pre-workout/" },

@@ -81,13 +81,13 @@ export default async function sitemap() {
     },
 
     {
-      path: "/product/",
+      path: "/distributorship/",
       priority: 0.8,
-      changeFrequency: "weekly",
+      changeFrequency: "monthly",
     },
 
     {
-      path: "/shop/",
+      path: "/product/",
       priority: 0.9,
       changeFrequency: "daily",
     },
@@ -119,6 +119,11 @@ export default async function sitemap() {
 
     {
       path: "/product/thermo-nuke-xt/",
+      priority: 1.0,
+      changeFrequency: "daily",
+    },
+    {
+      path: "/product/creatine-monohydrate/",
       priority: 1.0,
       changeFrequency: "daily",
     },

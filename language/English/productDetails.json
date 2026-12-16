@@ -2057,6 +2057,190 @@
       ]
 
     
+    },
+    {
+      "id": 6,
+      "slug": "creatine-monohydrate",
+      "name": "Creatine Monohydrate",
+      "category": "CREATINE",
+      "title": "Promolecules 100% Pure Micronized Creatine Monohydrate | 5g Per Serving | 64 Servings | 320g | Unflavoured",
+      "description": "Take your training to the next level with Promolecules 100% Pure Micronized Creatine Monohydrate. Made with a single-ingredient formula, it delivers 5g of micronized creatine per serving to support muscle strength, power and exercise performance. Unflavoured and easy to mix with your favourite beverage, it's a simple addition to your daily fitness routine.",
+      "seo": {
+        "title": "Promolecules Creatine Monohydrate 320g | 64 Servings",
+        "description": "Shop Promolecules 100% Pure Micronized Creatine Monohydrate. Get 5g per serving, 64 servings and an unflavoured single-ingredient formula for your fitness routine.",
+        "canonical": "https://www.promolecules.com/product/creatine-monohydrate/",
+        "og": {
+          "title": "Promolecules Creatine Monohydrate 320g | 64 Servings",
+          "type": "website",
+          "image": "https://www.promolecules.com/logo.webp",
+          "locale": "AE-DU",
+          "site_name": "Promolecules",
+          "description": "100% Pure Micronized Creatine Monohydrate with 5g per serving. 64 servings, unflavoured and zero added ingredients.",
+          "url": "https://www.promolecules.com/product/creatine-monohydrate/"
+        },
+        "author": "www.promolecules.com",
+        "geo": {
+          "region": "AE-DU",
+          "placename": "Dubai"
+        },
+        "language": "English",
+        "robots": "index,follow",
+        "twitter": {
+          "card": "summary_large_image",
+          "site": "Promolecules",
+          "title": "Promolecules Creatine Monohydrate 320g | 64 Servings",
+          "description": "100% Pure Micronized Creatine Monohydrate with 5g per serving. 64 servings, unflavoured and zero added ingredients.",
+          "image": "https://www.promolecules.com/logo.webp"
+        },
+        "ldjson": {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Promolecules",
+          "url": "https://www.promolecules.com/",
+          "logo": "https://www.promolecules.com/logo.webp",
+          "sameAs": [
+            "https://www.instagram.com/promolecules/",
+            "https://www.threads.com/@promolecules",
+            "https://x.com/promolecules",
+            "https://in.pinterest.com/promolecules/",
+            "https://www.youtube.com/@Promolecules",
+            "https://www.facebook.com/promolecules.official"
+          ],
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "contactType": "customer service",
+              "email": "contact@promolecules.com"
+            }
+          ]
+        }
+      },
+      "variants": [
+        {
+          "flavour": "Unflavoured",
+          "size": "320g",
+          "price": 20,
+          "image": "/Promolecules/creatine/front.webp"
+        }
+      ],
+      "discounted": 0,
+      "images": [
+        "/Promolecules/creatine/front.webp",
+        "/Promolecules/creatine/back.webp",
+        "/Promolecules/creatine/creatine 1.webp",
+        "/Promolecules/creatine/creatine 2.webp",
+        "/Promolecules/creatine/creatine 3.webp",
+        "/Promolecules/creatine/creatine 5.webp"
+      ],
+      "featuredimg": "/Promolecules/creatine/front.webp",
+      "supplementFactsImage": "/Promolecules/creatine/back.webp",
+      "servings": [
+        {
+          "size": "320g (64 Servings)",
+          "price": 20
+        }
+      ],
+      "keyBenefits": [
+        "Supports Muscle Strength",
+        "Helps Improve Power Output",
+        "Supports High-Intensity Exercise Performance",
+        "Provides 5g Pure Creatine Per Serving",
+        "Micronized for Convenient Mixing",
+        "Supports Daily Training Performance"
+      ],
+      "whychooseus": [
+        "100% Pure Creatine Monohydrate",
+        "Single-Ingredient Formula",
+        "5g Creatine Per Serving",
+        "Micronized Powder Formula",
+        "Zero Added Ingredients",
+        "64 Convenient Servings Per Pack"
+      ],
+      "howToUse": "Mix one 5g serving with water or your preferred beverage. Stir or shake well and consume promptly. Follow the recommended directions on the product packaging.",
+      "whatToAvoid": [
+        "Do not exceed the recommended serving size",
+        "Do not use if you are allergic or sensitive to any ingredient",
+        "Consult a healthcare professional if pregnant or breastfeeding",
+        "Consult a healthcare professional if taking medication or living with an existing medical condition, particularly kidney-related conditions",
+        "Keep out of reach of children",
+        "Store in a cool, dry place away from heat and direct sunlight",
+        "Keep the pouch tightly sealed after use",
+        "Do not consume if the product seal is damaged"
+      ],
+      "whoShouldUse": [
+        "Healthy adults aged 18 and above",
+        "Gym enthusiasts",
+        "Athletes and sports professionals",
+        "Strength and resistance trainers",
+        "Weightlifters and powerlifters",
+        "Fitness beginners",
+        "Individuals performing high-intensity exercise",
+        "Active individuals looking to support muscle strength and power"
+      ],
+      "safetyInformation": [
+        "Intended for healthy adults aged 18 years and above.",
+        "Consult a healthcare professional before use if pregnant, breastfeeding, taking medication or living with an existing medical condition, particularly kidney-related conditions.",
+        "Use only as directed and follow the recommended serving instructions.",
+        "Discontinue use if any adverse reaction occurs.",
+        "Keep out of reach of children.",
+        "Store in a cool, dry place, away from heat and direct sunlight.",
+        "Keep the pouch tightly sealed after use.",
+        "Always use a clean, dry utensil.",
+        "Do not consume if the product seal is damaged."
+      ],
+      "faqs": [
+        { "question": "What is Promolecules Creatine Monohydrate?", "answer": "Promolecules Creatine Monohydrate is a 100% pure micronized creatine supplement designed to support muscle strength, power and physical performance during training." },
+        { "question": "How much creatine does each serving contain?", "answer": "Each serving provides 5g (5,000mg) of micronized creatine monohydrate." },
+        { "question": "How many servings are available in one pack?", "answer": "Each 320g pouch contains 64 servings of 5g each." },
+        { "question": "Is Promolecules Creatine flavoured?", "answer": "No. It comes in an unflavoured formula, making it easy to mix with water or your preferred beverage." },
+        { "question": "Does it contain any additional ingredients?", "answer": "No. It features a single-ingredient formula containing 100% micronized creatine monohydrate, with no added ingredients." },
+        { "question": "How should I consume Promolecules Creatine?", "answer": "Mix one 5g serving with water or your preferred beverage. Stir or shake well and consume promptly. Follow the recommended directions on the product packaging." },
+        { "question": "Can beginners use creatine?", "answer": "Yes. Healthy adults aged 18 and above who are new to fitness can incorporate creatine into their nutrition routine, provided they follow the recommended serving instructions." },
+        { "question": "Can I take creatine on rest days?", "answer": "Yes. Creatine can be consumed consistently on both training and rest days as part of a regular supplementation routine." },
+        { "question": "When is the best time to take creatine?", "answer": "Creatine can be taken at a convenient time that fits your daily routine. Consistent daily intake is more important than a specific timing." },
+        { "question": "Does creatine help support muscle strength?", "answer": "Creatine supplementation can support muscle strength and power, particularly during repeated high-intensity exercise." },
+        { "question": "Do I need a loading phase?", "answer": "No. A loading phase is not essential. You can follow a consistent daily 5g serving routine." },
+        { "question": "How should I store the product?", "answer": "Store in a cool, dry place away from heat and direct sunlight. Keep the pouch tightly sealed after every use." }
+      ],
+      "reviews": [
+        { "id": 1, "name": "David Coleman", "country": "USA", "des": "Easy to mix and convenient to include in my daily fitness routine. A simple creatine formula." },
+        { "id": 2, "name": "Rajat Malhotra", "country": "India", "des": "I like the unflavoured formula. It mixes easily with water and fits perfectly into my workout routine." },
+        { "id": 3, "name": "Luis Martinez", "country": "Spain", "des": "A straightforward creatine supplement with no unnecessary ingredients. Exactly the kind of formula I prefer." },
+        { "id": 4, "name": "Mohit Yadav", "country": "India", "des": "The 5g serving size makes daily supplementation simple and convenient." },
+        { "id": 5, "name": "Alex Grant", "country": "UK", "des": "Unflavoured and easy to combine with my post-workout shake. Good everyday option." },
+        { "id": 6, "name": "Rahul Patil", "country": "India", "des": "I appreciate the single-ingredient formula. No added flavours or unnecessary extras." },
+        { "id": 7, "name": "Daniel Perez", "country": "Mexico", "des": "Convenient packaging and a simple serving routine. Easy to use consistently." },
+        { "id": 8, "name": "Siddharth Jain", "country": "India", "des": "A good addition to my strength training nutrition routine. The unflavoured powder is versatile." },
+        { "id": 9, "name": "Omar Ali", "country": "UAE", "des": "I like that each serving provides 5g of pure creatine. Simple and straightforward." },
+        { "id": 10, "name": "Chris Walker", "country": "USA", "des": "The micronized powder is convenient to mix with my preferred beverage." },
+        { "id": 11, "name": "Kunal Thakur", "country": "India", "des": "Great format for daily use. The 320g pack provides plenty of servings." },
+        { "id": 12, "name": "Victor Santos", "country": "Brazil", "des": "I prefer unflavoured supplements, and this fits perfectly into my daily nutrition routine." },
+        { "id": 13, "name": "James Porter", "country": "UK", "des": "No complicated formula, just micronized creatine monohydrate. Exactly what I was looking for." },
+        { "id": 14, "name": "Rohit Das", "country": "India", "des": "Easy to measure and convenient to take every day. Works well with my training schedule." },
+        { "id": 15, "name": "Carlos Rivera", "country": "Mexico", "des": "The neutral taste makes it easy to add to water or a protein shake." },
+        { "id": 16, "name": "Ahmed Farooq", "country": "UAE", "des": "A simple creatine option for my regular gym routine. I like the clean ingredient profile." },
+        { "id": 17, "name": "Aditya Menon", "country": "India", "des": "The 5g serving is convenient, and the unflavoured formula gives me flexibility." },
+        { "id": 18, "name": "Mark Lewis", "country": "Canada", "des": "Good everyday creatine format. Easy to incorporate into my fitness nutrition plan." },
+        { "id": 19, "name": "Rahul Sinha", "country": "India", "des": "I like the simplicity of having one ingredient and a clearly defined serving size." },
+        { "id": 20, "name": "Jake Turner", "country": "Australia", "des": "Convenient 320g pack with 64 servings. A practical option for consistent daily use." },
+        { "id": 21, "name": "Arjun Patel", "country": "India", "des": "Fits nicely into my weight training routine. The powder is easy to mix." },
+        { "id": 22, "name": "Daniel Costa", "country": "Portugal", "des": "I appreciate the pure creatine monohydrate formula without added ingredients." },
+        { "id": 23, "name": "Sahil Gupta", "country": "India", "des": "A convenient addition to my daily fitness routine. The unflavoured formula is a plus." },
+        { "id": 24, "name": "George Ivanov", "country": "Bulgaria", "des": "Straightforward product with a simple ingredient profile and convenient serving size." },
+        { "id": 25, "name": "Naveen Kumar", "country": "India", "des": "Easy to include in my post-workout nutrition. I like the 100% creatine formula." },
+        { "id": 26, "name": "Tom Hughes", "country": "UK", "des": "Micronized and unflavoured, making it easy to combine with other drinks." },
+        { "id": 27, "name": "Imran Sheikh", "country": "Pakistan", "des": "The 64-serving pack is convenient for maintaining a consistent supplementation routine." },
+        { "id": 28, "name": "Miguel Lopez", "country": "Spain", "des": "I like the no-frills approach. Pure creatine monohydrate with no added flavours." },
+        { "id": 29, "name": "Akash Sharma", "country": "India", "des": "A practical creatine supplement for anyone following a regular strength training routine." },
+        { "id": 30, "name": "Kevin Hall", "country": "USA", "des": "Simple formula, convenient serving size and versatile unflavoured powder. A good addition to my daily routine." }
+      ],
+      "supplementFacts": {
+        "servingSize": "5g",
+        "servingsPerContainer": "64",
+        "nutrients": [
+          { "name": "Creatine Monohydrate", "amount": "5,000mg" }
+        ]
+      }
     }
 
     

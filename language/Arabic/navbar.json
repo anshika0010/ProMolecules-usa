@@ -2,7 +2,7 @@
   "navbar": {
     "navigation_links": [
       { "label": "الرئيسية", "href": "/" },
-      { "label": "المتجر", "href": "/shop" },
+      { "label": "المتجر", "href": "/product" },
       { "label": "من نحن", "href": "/about" },
       { "label": "المدونة", "href": "/blog" },
       { "label": "تواصل معنا", "href": "/contact-us" }

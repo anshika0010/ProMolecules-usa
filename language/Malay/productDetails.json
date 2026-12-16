@@ -1998,6 +1998,379 @@
           "des": "Salah satu suplemen termogenik yang lebih baik pernah saya gunakan."
         }
       ]
+    },
+    {
+      "id": 6,
+      "slug": "creatine-monohydrate",
+      "name": "Kreatina Monohidrat",
+      "category": "CREATINE",
+      "title": "Promolecules Kreatina Monohidrat Mikronisasi 100% Tulen | 5g Setiap Hidangan | 64 Hidangan | 320g | Tanpa Perisa",
+      "description": "Tingkatkan prestasi latihan anda ke tahap seterusnya dengan Promolecules Kreatina Monohidrat Mikronisasi 100% Tulen. Dihasilkan dengan formula satu bahan, produk ini membekalkan 5g kreatina mikronisasi bagi setiap hidangan untuk menyokong kekuatan otot, kuasa dan prestasi senaman. Tanpa perisa dan mudah dicampurkan dengan minuman kegemaran anda, ia merupakan tambahan ringkas kepada rutin kecergasan harian anda.",
+      "seo": {
+        "title": "Promolecules Kreatina Monohidrat 320g | 64 Hidangan",
+        "description": "Beli Promolecules Kreatina Monohidrat Mikronisasi 100% Tulen. Dapatkan 5g setiap hidangan, 64 hidangan dan formula satu bahan tanpa perisa untuk rutin kecergasan anda.",
+        "canonical": "https://www.promolecules.com/product/creatine-monohydrate/",
+        "og": {
+          "title": "Promolecules Kreatina Monohidrat 320g | 64 Hidangan",
+          "type": "website",
+          "image": "https://www.promolecules.com/logo.webp",
+          "locale": "AE-DU",
+          "site_name": "Promolecules",
+          "description": "Kreatina Monohidrat Mikronisasi 100% Tulen dengan 5g setiap hidangan. 64 hidangan, tanpa perisa dan tanpa bahan tambahan.",
+          "url": "https://www.promolecules.com/product/creatine-monohydrate/"
+        },
+        "author": "Promolecules",
+        "geo": {
+          "region": "AE-DU",
+          "placename": "Dubai"
+        },
+        "language": "ms",
+        "robots": "index,follow",
+        "twitter": {
+          "card": "summary_large_image",
+          "site": "Promolecules",
+          "title": "Promolecules Kreatina Monohidrat 320g | 64 Hidangan",
+          "description": "Kreatina Monohidrat Mikronisasi 100% Tulen dengan 5g setiap hidangan. 64 hidangan, tanpa perisa dan tanpa bahan tambahan.",
+          "image": "https://www.promolecules.com/logo.webp"
+        },
+        "ldjson": {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Promolecules",
+          "url": "https://www.promolecules.com/",
+          "logo": "https://www.promolecules.com/logo.webp",
+          "sameAs": [
+            "https://www.instagram.com/promolecules/",
+            "https://www.threads.com/@promolecules",
+            "https://x.com/promolecules",
+            "https://in.pinterest.com/promolecules/",
+            "https://www.youtube.com/@Promolecules",
+            "https://www.facebook.com/promolecules.official"
+          ],
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "contactType": "khidmat pelanggan",
+              "email": "contact@promolecules.com"
+            }
+          ]
+        }
+      },
+      "variants": [
+        {
+          "flavour": "Tanpa Perisa",
+          "size": "320g",
+          "price": 20,
+          "image": "/Promolecules/creatine/front.webp"
+        }
+      ],
+      "discounted": 0,
+      "images": [
+        "/Promolecules/creatine/front.webp",
+        "/Promolecules/creatine/back.webp",
+        "/Promolecules/creatine/creatine 1.webp",
+        "/Promolecules/creatine/creatine 2.webp",
+        "/Promolecules/creatine/creatine 3.webp",
+        "/Promolecules/creatine/creatine 5.webp"
+      ],
+      "featuredimg": "/Promolecules/creatine/front.webp",
+      "servings": [
+        {
+          "size": "320g (64 Hidangan)",
+          "price": 20
+        }
+      ],
+      "keyBenefits": [
+        "Menyokong Kekuatan Otot",
+        "Membantu Meningkatkan Kuasa Fizikal",
+        "Menyokong Prestasi Senaman Intensiti Tinggi",
+        "Membekalkan 5g Kreatina Tulen Setiap Hidangan",
+        "Dimikronisasi untuk Campuran yang Lebih Mudah",
+        "Menyokong Prestasi Latihan Harian"
+      ],
+      "whychooseus": [
+        "Kreatina Monohidrat 100% Tulen",
+        "Formula Satu Bahan",
+        "5g Kreatina Setiap Hidangan",
+        "Formula Serbuk Mikronisasi",
+        "Tiada Bahan Tambahan",
+        "64 Hidangan Mudah bagi Setiap Pek"
+      ],
+      "howToUse": "Campurkan satu hidangan 5g dengan air atau minuman pilihan anda. Kacau atau goncang sehingga sebati dan minum segera. Ikuti arahan penggunaan yang disyorkan pada pembungkusan produk.",
+      "whatToAvoid": [
+        "Jangan melebihi saiz hidangan yang disyorkan.",
+        "Jangan gunakan jika anda alah atau sensitif terhadap mana-mana bahan.",
+        "Dapatkan nasihat profesional kesihatan jika hamil atau menyusukan anak.",
+        "Dapatkan nasihat profesional kesihatan jika mengambil ubat atau mempunyai keadaan kesihatan sedia ada, terutamanya masalah berkaitan buah pinggang.",
+        "Jauhkan daripada capaian kanak-kanak.",
+        "Simpan di tempat yang sejuk dan kering, jauh daripada haba dan cahaya matahari langsung.",
+        "Pastikan pek ditutup rapat selepas digunakan.",
+        "Jangan gunakan jika meterai keselamatan produk rosak."
+      ],
+      "whoShouldUse": [
+        "Orang dewasa yang sihat berumur 18 tahun ke atas",
+        "Peminat gimnasium",
+        "Atlet dan profesional sukan",
+        "Individu yang menjalani latihan kekuatan dan rintangan",
+        "Pengangkat berat dan atlet powerlifting",
+        "Individu yang baru bermula dalam kecergasan",
+        "Individu yang melakukan senaman intensiti tinggi",
+        "Individu aktif yang ingin menyokong kekuatan dan kuasa otot"
+      ],
+      "safetyInformation": [
+        "Dikhususkan untuk orang dewasa yang sihat berumur 18 tahun ke atas.",
+        "Dapatkan nasihat profesional kesihatan sebelum penggunaan jika hamil, menyusukan anak, mengambil ubat atau mempunyai keadaan kesihatan sedia ada, terutamanya masalah berkaitan buah pinggang.",
+        "Gunakan hanya mengikut arahan dan patuhi panduan hidangan yang disyorkan.",
+        "Hentikan penggunaan jika berlaku sebarang tindak balas yang tidak diingini.",
+        "Jauhkan daripada capaian kanak-kanak.",
+        "Simpan di tempat yang sejuk dan kering, jauh daripada haba dan cahaya matahari langsung.",
+        "Pastikan pek ditutup rapat selepas digunakan.",
+        "Sentiasa gunakan sudu atau peralatan yang bersih dan kering.",
+        "Jangan gunakan jika meterai keselamatan produk rosak."
+      ],
+      "faqs": [
+        {
+          "question": "Apakah Promolecules Kreatina Monohidrat?",
+          "answer": "Promolecules Kreatina Monohidrat ialah suplemen kreatina mikronisasi 100% tulen yang direka untuk menyokong kekuatan otot, kuasa dan prestasi fizikal semasa latihan."
+        },
+        {
+          "question": "Berapakah kandungan kreatina dalam setiap hidangan?",
+          "answer": "Setiap hidangan membekalkan 5g (5,000mg) kreatina monohidrat mikronisasi."
+        },
+        {
+          "question": "Berapakah jumlah hidangan dalam satu pek?",
+          "answer": "Setiap pek 320g mengandungi 64 hidangan, dengan 5g bagi setiap hidangan."
+        },
+        {
+          "question": "Adakah Promolecules Kreatina mempunyai perisa?",
+          "answer": "Tidak. Produk ini mempunyai formula tanpa perisa dan mudah dicampurkan dengan air atau minuman pilihan anda."
+        },
+        {
+          "question": "Adakah produk ini mengandungi bahan tambahan?",
+          "answer": "Tidak. Produk ini menggunakan formula satu bahan yang mengandungi 100% kreatina monohidrat mikronisasi tanpa bahan tambahan."
+        },
+        {
+          "question": "Bagaimanakah cara mengambil Promolecules Kreatina?",
+          "answer": "Campurkan satu hidangan 5g dengan air atau minuman pilihan anda. Kacau atau goncang sehingga sebati dan minum segera. Ikuti arahan penggunaan yang disyorkan pada pembungkusan produk."
+        },
+        {
+          "question": "Bolehkah individu yang baru bermula menggunakan kreatina?",
+          "answer": "Ya. Orang dewasa yang sihat berumur 18 tahun ke atas dan baru memulakan aktiviti kecergasan boleh memasukkan kreatina ke dalam rutin pemakanan mereka dengan mengikuti arahan hidangan yang disyorkan."
+        },
+        {
+          "question": "Bolehkah saya mengambil kreatina pada hari rehat?",
+          "answer": "Ya. Kreatina boleh diambil secara konsisten pada hari latihan dan hari rehat sebagai sebahagian daripada rutin pengambilan suplemen harian."
+        },
+        {
+          "question": "Bilakah waktu terbaik untuk mengambil kreatina?",
+          "answer": "Kreatina boleh diambil pada bila-bila masa yang sesuai dengan rutin harian anda. Pengambilan harian secara konsisten lebih penting berbanding waktu pengambilan tertentu."
+        },
+        {
+          "question": "Adakah kreatina membantu menyokong kekuatan otot?",
+          "answer": "Pengambilan suplemen kreatina boleh membantu menyokong kekuatan dan kuasa otot, terutamanya semasa melakukan senaman intensiti tinggi secara berulang."
+        },
+        {
+          "question": "Adakah saya memerlukan fasa pemuatan kreatina?",
+          "answer": "Tidak. Fasa pemuatan tidak wajib. Anda boleh mengikuti rutin pengambilan harian yang konsisten sebanyak 5g."
+        },
+        {
+          "question": "Bagaimanakah cara menyimpan produk ini?",
+          "answer": "Simpan di tempat yang sejuk dan kering, jauh daripada haba dan cahaya matahari langsung. Pastikan pek ditutup rapat selepas setiap penggunaan."
+        }
+      ],
+      "reviews": [
+        {
+          "id": 1,
+          "name": "David Coleman",
+          "country": "Amerika Syarikat",
+          "des": "Mudah dicampurkan dan senang dimasukkan ke dalam rutin kecergasan harian saya. Formula kreatina yang ringkas."
+        },
+        {
+          "id": 2,
+          "name": "Rajat Malhotra",
+          "country": "India",
+          "des": "Saya suka formula tanpa perisanya. Ia mudah dicampurkan dengan air dan sesuai dengan rutin latihan saya."
+        },
+        {
+          "id": 3,
+          "name": "Luis Martinez",
+          "country": "Sepanyol",
+          "des": "Suplemen kreatina yang ringkas tanpa bahan yang tidak diperlukan. Tepat seperti formula yang saya gemari."
+        },
+        {
+          "id": 4,
+          "name": "Mohit Yadav",
+          "country": "India",
+          "des": "Saiz hidangan 5g menjadikan pengambilan suplemen harian lebih mudah dan praktikal."
+        },
+        {
+          "id": 5,
+          "name": "Alex Grant",
+          "country": "United Kingdom",
+          "des": "Tanpa perisa dan mudah dicampurkan dengan minuman selepas latihan saya. Pilihan yang baik untuk kegunaan harian."
+        },
+        {
+          "id": 6,
+          "name": "Rahul Patil",
+          "country": "India",
+          "des": "Saya menghargai formula satu bahan ini. Tiada perisa tambahan atau bahan yang tidak diperlukan."
+        },
+        {
+          "id": 7,
+          "name": "Daniel Perez",
+          "country": "Mexico",
+          "des": "Pembungkusan yang praktikal dan rutin pengambilan yang mudah. Senang digunakan secara konsisten."
+        },
+        {
+          "id": 8,
+          "name": "Siddharth Jain",
+          "country": "India",
+          "des": "Tambahan yang baik untuk rutin pemakanan latihan kekuatan saya. Serbuk tanpa perisa ini sangat serba guna."
+        },
+        {
+          "id": 9,
+          "name": "Omar Ali",
+          "country": "Emiriah Arab Bersatu",
+          "des": "Saya suka setiap hidangan membekalkan 5g kreatina tulen. Ringkas dan mudah."
+        },
+        {
+          "id": 10,
+          "name": "Chris Walker",
+          "country": "Amerika Syarikat",
+          "des": "Serbuk mikronisasi ini mudah dicampurkan dengan minuman pilihan saya."
+        },
+        {
+          "id": 11,
+          "name": "Kunal Thakur",
+          "country": "India",
+          "des": "Format yang sangat baik untuk kegunaan harian. Pek 320g menyediakan jumlah hidangan yang mencukupi."
+        },
+        {
+          "id": 12,
+          "name": "Victor Santos",
+          "country": "Brazil",
+          "des": "Saya lebih gemar suplemen tanpa perisa dan produk ini sesuai dengan rutin pemakanan harian saya."
+        },
+        {
+          "id": 13,
+          "name": "James Porter",
+          "country": "United Kingdom",
+          "des": "Tiada formula yang rumit, hanya kreatina monohidrat mikronisasi. Tepat seperti yang saya cari."
+        },
+        {
+          "id": 14,
+          "name": "Rohit Das",
+          "country": "India",
+          "des": "Mudah disukat dan praktikal untuk diambil setiap hari. Sesuai dengan jadual latihan saya."
+        },
+        {
+          "id": 15,
+          "name": "Carlos Rivera",
+          "country": "Mexico",
+          "des": "Rasa neutral menjadikannya mudah dicampurkan dengan air atau minuman protein."
+        },
+        {
+          "id": 16,
+          "name": "Ahmed Farooq",
+          "country": "Emiriah Arab Bersatu",
+          "des": "Pilihan kreatina yang ringkas untuk rutin gimnasium saya. Saya suka profil bahan yang bersih."
+        },
+        {
+          "id": 17,
+          "name": "Aditya Menon",
+          "country": "India",
+          "des": "Hidangan 5g sangat praktikal dan formula tanpa perisa memberikan lebih banyak fleksibiliti."
+        },
+        {
+          "id": 18,
+          "name": "Mark Lewis",
+          "country": "Kanada",
+          "des": "Format kreatina yang baik untuk kegunaan harian. Mudah dimasukkan ke dalam pelan pemakanan kecergasan saya."
+        },
+        {
+          "id": 19,
+          "name": "Rahul Sinha",
+          "country": "India",
+          "des": "Saya suka kesederhanaan satu bahan dengan saiz hidangan yang ditetapkan dengan jelas."
+        },
+        {
+          "id": 20,
+          "name": "Jake Turner",
+          "country": "Australia",
+          "des": "Pek 320g yang praktikal dengan 64 hidangan. Pilihan yang sesuai untuk penggunaan harian secara konsisten."
+        },
+        {
+          "id": 21,
+          "name": "Arjun Patel",
+          "country": "India",
+          "des": "Sesuai dengan rutin latihan beban saya. Serbuk ini mudah dicampurkan."
+        },
+        {
+          "id": 22,
+          "name": "Daniel Costa",
+          "country": "Portugal",
+          "des": "Saya menghargai formula kreatina monohidrat tulen tanpa bahan tambahan."
+        },
+        {
+          "id": 23,
+          "name": "Sahil Gupta",
+          "country": "India",
+          "des": "Tambahan yang praktikal untuk rutin kecergasan harian saya. Formula tanpa perisa merupakan satu kelebihan."
+        },
+        {
+          "id": 24,
+          "name": "George Ivanov",
+          "country": "Bulgaria",
+          "des": "Produk yang ringkas dengan profil bahan yang jelas dan saiz hidangan yang praktikal."
+        },
+        {
+          "id": 25,
+          "name": "Naveen Kumar",
+          "country": "India",
+          "des": "Mudah dimasukkan ke dalam pemakanan selepas latihan. Saya suka formula kreatina 100% ini."
+        },
+        {
+          "id": 26,
+          "name": "Tom Hughes",
+          "country": "United Kingdom",
+          "des": "Mikronisasi dan tanpa perisa, menjadikannya mudah dicampurkan dengan minuman lain."
+        },
+        {
+          "id": 27,
+          "name": "Imran Sheikh",
+          "country": "Pakistan",
+          "des": "Pek 64 hidangan sangat praktikal untuk mengekalkan rutin pengambilan suplemen yang konsisten."
+        },
+        {
+          "id": 28,
+          "name": "Miguel Lopez",
+          "country": "Sepanyol",
+          "des": "Saya suka pendekatan yang ringkas. Kreatina monohidrat tulen tanpa perisa tambahan."
+        },
+        {
+          "id": 29,
+          "name": "Akash Sharma",
+          "country": "India",
+          "des": "Suplemen kreatina yang praktikal untuk sesiapa sahaja yang mengikuti rutin latihan kekuatan secara konsisten."
+        },
+        {
+          "id": 30,
+          "name": "Kevin Hall",
+          "country": "Amerika Syarikat",
+          "des": "Formula ringkas, saiz hidangan yang praktikal dan serbuk tanpa perisa yang serba guna. Tambahan yang baik untuk rutin harian saya."
+        }
+      ],
+      "supplementFacts": {
+        "servingSize": "5g",
+        "servingsPerContainer": "64",
+        "nutrients": [
+          {
+            "name": "Kreatina Monohidrat",
+            "amount": "5,000mg"
+          }
+        ]
+      },
+      "supplementFactsImage": "/Promolecules/creatine/back.webp"
     }
   ]
 }

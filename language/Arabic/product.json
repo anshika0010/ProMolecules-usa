@@ -5,7 +5,8 @@
     { "value": "PRE-WORKOUT", "label": "ما قبل التمرين" },
     { "value": "FAT BURNER", "label": "حارق الدهون" },
     { "value": "ATP BOOSTER", "label": "معزّز ATP" },
-    { "value": "MUSCLE HYDRATION", "label": "ترطيب العضلات" }
+    { "value": "MUSCLE HYDRATION", "label": "ترطيب العضلات" },
+    { "value": "CREATINE", "label": "كرياتين" }
   ],
   "search": "بحث...",
   "sort": "ترتيب",

@@ -7,7 +7,7 @@
       },
       {
         "label": "فروشگاه",
-        "href": "/shop"
+        "href": "/product"
       },
       {
         "label": "درباره ما",
@@ -45,7 +45,7 @@
       "technical_code": "اجزای React/Next.js، هوک‌ها، Framer Motion، آیکون‌ها، وضعیت‌ها، مدیریت‌کننده‌های رویداد، رفتار پیمایش، کلاس‌های CSS و SearchModal را بدون تغییر نگه دارید. فقط متن‌های ثابت قابل مشاهده برای کاربران را ترجمه کنید.",
       "routes": [
         "/",
-        "/shop",
+        "/product",
         "/about",
         "/blog",
         "/contact-us"

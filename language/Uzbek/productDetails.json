@@ -1998,6 +1998,379 @@
           "des": "Men ishlatgan eng yaxshi termogenik qo'shimchalardan biri."
         }
       ]
+    },
+    {
+      "id": 6,
+      "slug": "creatine-monohydrate",
+      "name": "Kreatin Monogidrat",
+      "category": "CREATINE",
+      "title": "Promolecules 100% Sof Mikronizatsiyalangan Kreatin Monogidrat | Har Bir Porsiyada 5g | 64 Porsiya | 320g | Ta’msiz",
+      "description": "Promolecules 100% Sof Mikronizatsiyalangan Kreatin Monogidrat bilan mashg‘ulotlaringizni yangi bosqichga olib chiqing. Bitta tarkibiy qismdan iborat formula har bir porsiyada 5g mikronizatsiyalangan kreatin bilan ta’minlaydi va mushak kuchi, quvvati hamda jismoniy samaradorligini oshirishga yordam beradi. Ta’msiz va sevimli ichimligingiz bilan oson aralashtiriladi. Kundalik mashg‘ulot va jismoniy faollik tartibingizga qo‘shish uchun qulay tanlov.",
+      "seo": {
+        "title": "Promolecules Kreatin Monogidrat 320g | 64 Porsiya",
+        "description": "Promolecules 100% Sof Mikronizatsiyalangan Kreatin Monogidratni xarid qiling. Har bir porsiyada 5g kreatin, jami 64 porsiya va kundalik mashg‘ulotlaringiz uchun qo‘shimcha tarkibiy qismlarsiz ta’msiz formula.",
+        "canonical": "https://www.promolecules.com/product/creatine-monohydrate/",
+        "og": {
+          "title": "Promolecules Kreatin Monogidrat 320g | 64 Porsiya",
+          "type": "website",
+          "image": "https://www.promolecules.com/logo.webp",
+          "locale": "AE-DU",
+          "site_name": "Promolecules",
+          "description": "Har bir porsiyada 5g bo‘lgan 100% Sof Mikronizatsiyalangan Kreatin Monogidrat. 64 porsiya, ta’msiz va qo‘shimcha tarkibiy qismlarsiz.",
+          "url": "https://www.promolecules.com/product/creatine-monohydrate/"
+        },
+        "author": "Promolecules",
+        "geo": {
+          "region": "AE-DU",
+          "placename": "Dubai"
+        },
+        "language": "uz",
+        "robots": "index,follow",
+        "twitter": {
+          "card": "summary_large_image",
+          "site": "Promolecules",
+          "title": "Promolecules Kreatin Monogidrat 320g | 64 Porsiya",
+          "description": "Har bir porsiyada 5g bo‘lgan 100% Sof Mikronizatsiyalangan Kreatin Monogidrat. 64 porsiya, ta’msiz va qo‘shimcha tarkibiy qismlarsiz.",
+          "image": "https://www.promolecules.com/logo.webp"
+        },
+        "ldjson": {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": "Promolecules",
+          "url": "https://www.promolecules.com/",
+          "logo": "https://www.promolecules.com/logo.webp",
+          "sameAs": [
+            "https://www.instagram.com/promolecules/",
+            "https://www.threads.com/@promolecules",
+            "https://x.com/promolecules",
+            "https://in.pinterest.com/promolecules/",
+            "https://www.youtube.com/@Promolecules",
+            "https://www.facebook.com/promolecules.official"
+          ],
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "contactType": "mijozlarga xizmat ko‘rsatish",
+              "email": "contact@promolecules.com"
+            }
+          ]
+        }
+      },
+      "variants": [
+        {
+          "flavour": "Ta’msiz",
+          "size": "320g",
+          "price": 20,
+          "image": "/Promolecules/creatine/front.webp"
+        }
+      ],
+      "discounted": 0,
+      "images": [
+        "/Promolecules/creatine/front.webp",
+        "/Promolecules/creatine/back.webp",
+        "/Promolecules/creatine/creatine 1.webp",
+        "/Promolecules/creatine/creatine 2.webp",
+        "/Promolecules/creatine/creatine 3.webp",
+        "/Promolecules/creatine/creatine 5.webp"
+      ],
+      "featuredimg": "/Promolecules/creatine/front.webp",
+      "servings": [
+        {
+          "size": "320g (64 Porsiya)",
+          "price": 20
+        }
+      ],
+      "keyBenefits": [
+        "Mushak kuchini oshirishga yordam beradi",
+        "Jismoniy quvvatni yaxshilashga yordam beradi",
+        "Yuqori intensivlikdagi mashqlarda samaradorlikni qo‘llab-quvvatlaydi",
+        "Har bir porsiyada 5g sof kreatin mavjud",
+        "Oson aralashishi uchun mikronizatsiyalangan",
+        "Kundalik mashg‘ulotlar samaradorligini qo‘llab-quvvatlaydi"
+      ],
+      "whychooseus": [
+        "100% Sof Kreatin Monogidrat",
+        "Bitta tarkibiy qismdan iborat formula",
+        "Har bir porsiyada 5g kreatin",
+        "Mikronizatsiyalangan kukun formulasi",
+        "Qo‘shimcha tarkibiy qismlarsiz",
+        "Har bir qadoqda 64 ta qulay porsiya"
+      ],
+      "howToUse": "5g miqdoridagi bir porsiyani suv yoki sevimli ichimligingiz bilan aralashtiring. Yaxshilab aralashtiring yoki silkiting va darhol iste’mol qiling. Mahsulot qadoqidagi foydalanish bo‘yicha ko‘rsatmalarga amal qiling.",
+      "whatToAvoid": [
+        "Tavsiya etilgan iste’mol miqdoridan oshirmang.",
+        "Tarkibiy qismlardan birortasiga allergiyangiz yoki sezgirligingiz bo‘lsa, mahsulotni ishlatmang.",
+        "Homiladorlik yoki emizish davrida sog‘liqni saqlash mutaxassisi bilan maslahatlashing.",
+        "Dori vositalarini qabul qilayotgan bo‘lsangiz yoki avvaldan mavjud kasalligingiz bo‘lsa, ayniqsa buyrak bilan bog‘liq muammolarda, sog‘liqni saqlash mutaxassisi bilan maslahatlashing.",
+        "Bolalar qo‘li yetmaydigan joyda saqlang.",
+        "Issiqlik va to‘g‘ridan-to‘g‘ri quyosh nuridan uzoq, salqin va quruq joyda saqlang.",
+        "Ishlatgandan keyin qadoqni mahkam yoping.",
+        "Mahsulotning himoya muhri shikastlangan bo‘lsa, iste’mol qilmang."
+      ],
+      "whoShouldUse": [
+        "18 yosh va undan katta sog‘lom kattalar",
+        "Bodibilding bilan shug‘ullanuvchilar",
+        "Sportchilar va professional sport vakillari",
+        "Kuch va chidamlilik mashqlarini bajaradiganlar",
+        "Og‘ir atletika va pauerlifting bilan shug‘ullanuvchilar",
+        "Fitness bilan endigina shug‘ullanishni boshlaganlar",
+        "Yuqori intensivlikdagi mashqlarni bajaradiganlar",
+        "Mushak kuchi va quvvatini oshirishni istaydigan faol insonlar"
+      ],
+      "safetyInformation": [
+        "18 yosh va undan katta sog‘lom kattalar uchun mo‘ljallangan.",
+        "Homiladorlik, emizish, dori vositalarini qabul qilish yoki avvaldan mavjud kasalliklar, ayniqsa buyrak bilan bog‘liq muammolar bo‘lsa, foydalanishdan oldin sog‘liqni saqlash mutaxassisi bilan maslahatlashing.",
+        "Faqat ko‘rsatmalarga muvofiq foydalaning va tavsiya etilgan iste’mol miqdoriga rioya qiling.",
+        "Nojo‘ya reaksiya yuzaga kelsa, foydalanishni to‘xtating.",
+        "Bolalar qo‘li yetmaydigan joyda saqlang.",
+        "Issiqlik va to‘g‘ridan-to‘g‘ri quyosh nuridan uzoq, salqin va quruq joyda saqlang.",
+        "Ishlatgandan keyin qadoqni mahkam yoping.",
+        "Har doim toza va quruq o‘lchov vositasidan foydalaning.",
+        "Mahsulotning himoya muhri shikastlangan bo‘lsa, iste’mol qilmang."
+      ],
+      "faqs": [
+        {
+          "question": "Promolecules Kreatin Monogidrat nima?",
+          "answer": "Promolecules Kreatin Monogidrat — mashg‘ulotlar davomida mushak kuchi, quvvati va jismoniy samaradorligini qo‘llab-quvvatlash uchun ishlab chiqilgan 100% sof mikronizatsiyalangan kreatin qo‘shimchasidir."
+        },
+        {
+          "question": "Har bir porsiyada qancha kreatin mavjud?",
+          "answer": "Har bir porsiyada 5g (5 000mg) mikronizatsiyalangan kreatin monogidrat mavjud."
+        },
+        {
+          "question": "Bir qadoqda nechta porsiya mavjud?",
+          "answer": "Har bir 320g qadoqda 5g dan jami 64 ta porsiya mavjud."
+        },
+        {
+          "question": "Promolecules Kreatinining ta’mi bormi?",
+          "answer": "Yo‘q. U ta’msiz formula bo‘lib, suv yoki sevimli ichimligingiz bilan oson aralashadi."
+        },
+        {
+          "question": "Mahsulot tarkibida qo‘shimcha ingredientlar bormi?",
+          "answer": "Yo‘q. Mahsulot qo‘shimcha ingredientlarsiz, 100% mikronizatsiyalangan kreatin monogidratdan iborat yagona tarkibli formulaga ega."
+        },
+        {
+          "question": "Promolecules Kreatinini qanday iste’mol qilish kerak?",
+          "answer": "5g miqdoridagi bir porsiyani suv yoki sevimli ichimligingiz bilan aralashtiring. Yaxshilab aralashtiring yoki silkiting va darhol iste’mol qiling. Mahsulot qadoqidagi ko‘rsatmalarga amal qiling."
+        },
+        {
+          "question": "Yangi boshlovchilar kreatin iste’mol qilishi mumkinmi?",
+          "answer": "Ha. Jismoniy faollikni endi boshlayotgan 18 yosh va undan katta sog‘lom kattalar tavsiya etilgan iste’mol ko‘rsatmalariga amal qilgan holda kreatinni kundalik ovqatlanish tartibiga qo‘shishlari mumkin."
+        },
+        {
+          "question": "Dam olish kunlarida ham kreatin ichish mumkinmi?",
+          "answer": "Ha. Kreatinni kundalik qo‘shimcha sifatida mashg‘ulot kunlarida ham, dam olish kunlarida ham muntazam iste’mol qilish mumkin."
+        },
+        {
+          "question": "Kreatinni qaysi vaqtda iste’mol qilish yaxshiroq?",
+          "answer": "Kreatinni kundalik tartibingizga mos keladigan qulay vaqtda iste’mol qilishingiz mumkin. Muayyan vaqtdan ko‘ra, har kuni muntazam iste’mol qilish muhimroq."
+        },
+        {
+          "question": "Kreatin mushak kuchini oshirishga yordam beradimi?",
+          "answer": "Kreatin qo‘shimchasi mushak kuchi va quvvatini qo‘llab-quvvatlashi mumkin, ayniqsa takroriy yuqori intensivlikdagi mashqlar davomida."
+        },
+        {
+          "question": "Kreatinni yuklash bosqichini bajarishim kerakmi?",
+          "answer": "Yo‘q. Yuklash bosqichi majburiy emas. Har kuni muntazam ravishda 5g iste’mol qilish tartibiga amal qilishingiz mumkin."
+        },
+        {
+          "question": "Mahsulotni qanday saqlash kerak?",
+          "answer": "Issiqlik va to‘g‘ridan-to‘g‘ri quyosh nuridan uzoq, salqin va quruq joyda saqlang. Har foydalanishdan keyin qadoqni mahkam yoping."
+        }
+      ],
+      "reviews": [
+        {
+          "id": 1,
+          "name": "David Coleman",
+          "country": "AQSh",
+          "des": "Oson aralashadi va kundalik fitness tartibimga qo‘shish uchun juda qulay. Oddiy kreatin formulasi."
+        },
+        {
+          "id": 2,
+          "name": "Rajat Malhotra",
+          "country": "Hindiston",
+          "des": "Ta’msiz formulasi menga yoqadi. Suv bilan oson aralashadi va mashg‘ulotlar tartibimga juda mos keladi."
+        },
+        {
+          "id": 3,
+          "name": "Luis Martinez",
+          "country": "Ispaniya",
+          "des": "Keraksiz tarkibiy qismlarsiz oddiy kreatin qo‘shimchasi. Aynan men afzal ko‘radigan formula."
+        },
+        {
+          "id": 4,
+          "name": "Mohit Yadav",
+          "country": "Hindiston",
+          "des": "5g porsiya kundalik qo‘shimcha iste’molini sodda va qulay qiladi."
+        },
+        {
+          "id": 5,
+          "name": "Alex Grant",
+          "country": "Buyuk Britaniya",
+          "des": "Ta’msiz va mashg‘ulotdan keyingi kokteylim bilan oson aralashadi. Kundalik foydalanish uchun ajoyib tanlov."
+        },
+        {
+          "id": 6,
+          "name": "Rahul Patil",
+          "country": "Hindiston",
+          "des": "Bitta tarkibiy qismdan iborat formulasi menga yoqadi. Qo‘shimcha ta’m beruvchilar yoki keraksiz ingredientlar yo‘q."
+        },
+        {
+          "id": 7,
+          "name": "Daniel Perez",
+          "country": "Meksika",
+          "des": "Qulay qadoq va oddiy iste’mol tartibi. Muntazam foydalanish oson."
+        },
+        {
+          "id": 8,
+          "name": "Siddharth Jain",
+          "country": "Hindiston",
+          "des": "Kuch mashqlari uchun ovqatlanish tartibimga ajoyib qo‘shimcha. Ta’msiz kukun turli ichimliklar bilan ishlatishga qulay."
+        },
+        {
+          "id": 9,
+          "name": "Omar Ali",
+          "country": "Birlashgan Arab Amirliklari",
+          "des": "Har bir porsiyada 5g sof kreatin mavjudligi menga yoqadi. Oddiy va tushunarli."
+        },
+        {
+          "id": 10,
+          "name": "Chris Walker",
+          "country": "AQSh",
+          "des": "Mikronizatsiyalangan kukun qulay va sevimli ichimligim bilan oson aralashadi."
+        },
+        {
+          "id": 11,
+          "name": "Kunal Thakur",
+          "country": "Hindiston",
+          "des": "Kundalik foydalanish uchun ajoyib hajm. 320g qadoqda yetarlicha porsiya mavjud."
+        },
+        {
+          "id": 12,
+          "name": "Victor Santos",
+          "country": "Braziliya",
+          "des": "Men ta’msiz qo‘shimchalarni afzal ko‘raman va bu mahsulot kundalik ovqatlanish tartibimga juda mos keladi."
+        },
+        {
+          "id": 13,
+          "name": "James Porter",
+          "country": "Buyuk Britaniya",
+          "des": "Murakkab formula yo‘q, faqat mikronizatsiyalangan kreatin monogidrat. Aynan izlagan mahsulotim."
+        },
+        {
+          "id": 14,
+          "name": "Rohit Das",
+          "country": "Hindiston",
+          "des": "O‘lchash oson va har kuni iste’mol qilish qulay. Mashg‘ulotlar jadvalimga yaxshi mos keladi."
+        },
+        {
+          "id": 15,
+          "name": "Carlos Rivera",
+          "country": "Meksika",
+          "des": "Neytral ta’mi suv yoki protein kokteyli bilan aralashtirishni osonlashtiradi."
+        },
+        {
+          "id": 16,
+          "name": "Ahmed Farooq",
+          "country": "Birlashgan Arab Amirliklari",
+          "des": "Sport zalidagi kundalik tartibim uchun oddiy kreatin tanlovi. Tarkibining soddaligi menga yoqadi."
+        },
+        {
+          "id": 17,
+          "name": "Aditya Menon",
+          "country": "Hindiston",
+          "des": "5g porsiya juda qulay, ta’msiz formula esa undan turli usullarda foydalanish imkonini beradi."
+        },
+        {
+          "id": 18,
+          "name": "Mark Lewis",
+          "country": "Kanada",
+          "des": "Kundalik foydalanish uchun yaxshi kreatin. Uni sport ovqatlanish rejamga qo‘shish oson."
+        },
+        {
+          "id": 19,
+          "name": "Rahul Sinha",
+          "country": "Hindiston",
+          "des": "Faqat bitta tarkibiy qism va aniq belgilangan porsiya mavjudligi menga yoqadi."
+        },
+        {
+          "id": 20,
+          "name": "Jake Turner",
+          "country": "Avstraliya",
+          "des": "64 porsiyali 320g qulay qadoq. Har kuni muntazam iste’mol qilish uchun yaxshi tanlov."
+        },
+        {
+          "id": 21,
+          "name": "Arjun Patel",
+          "country": "Hindiston",
+          "des": "Og‘irlik bilan mashq qilish tartibimga juda mos keladi. Kukun oson aralashadi."
+        },
+        {
+          "id": 22,
+          "name": "Daniel Costa",
+          "country": "Portugaliya",
+          "des": "Qo‘shimcha tarkibiy qismlarsiz sof kreatin monogidrat formulasini qadrlayman."
+        },
+        {
+          "id": 23,
+          "name": "Sahil Gupta",
+          "country": "Hindiston",
+          "des": "Kundalik fitness tartibimga qulay qo‘shimcha. Ta’msiz formulasi katta afzallik."
+        },
+        {
+          "id": 24,
+          "name": "George Ivanov",
+          "country": "Bolgariya",
+          "des": "Tarkibi aniq va har bir porsiyasi qulay miqdorda bo‘lgan oddiy mahsulot."
+        },
+        {
+          "id": 25,
+          "name": "Naveen Kumar",
+          "country": "Hindiston",
+          "des": "Mashg‘ulotdan keyingi ovqatlanish tartibimga qo‘shish oson. 100% kreatindan iborat formulasi menga yoqadi."
+        },
+        {
+          "id": 26,
+          "name": "Tom Hughes",
+          "country": "Buyuk Britaniya",
+          "des": "Mikronizatsiyalangan va ta’msiz bo‘lgani uchun boshqa ichimliklar bilan aralashtirish oson."
+        },
+        {
+          "id": 27,
+          "name": "Imran Sheikh",
+          "country": "Pokiston",
+          "des": "64 porsiyali qadoq muntazam qo‘shimcha iste’mol qilish tartibini saqlash uchun qulay."
+        },
+        {
+          "id": 28,
+          "name": "Miguel Lopez",
+          "country": "Ispaniya",
+          "des": "Ortiqcha qo‘shimchalarsiz sodda yondashuv menga yoqadi. Qo‘shimcha ta’m beruvchilarsiz sof kreatin monogidrat."
+        },
+        {
+          "id": 29,
+          "name": "Akash Sharma",
+          "country": "Hindiston",
+          "des": "Muntazam kuch mashqlari bilan shug‘ullanadigan har bir kishi uchun qulay kreatin qo‘shimchasi."
+        },
+        {
+          "id": 30,
+          "name": "Kevin Hall",
+          "country": "AQSh",
+          "des": "Oddiy formula, qulay porsiya va turli ichimliklar bilan aralashtirish mumkin bo‘lgan ta’msiz kukun. Kundalik tartibimga ajoyib qo‘shimcha."
+        }
+      ],
+      "supplementFacts": {
+        "servingSize": "5g",
+        "servingsPerContainer": "64",
+        "nutrients": [
+          {
+            "name": "Kreatin Monogidrat",
+            "amount": "5.000mg"
+          }
+        ]
+      },
+      "supplementFactsImage": "/Promolecules/creatine/back.webp"
     }
   ]
 }

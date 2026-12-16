@@ -1,0 +1,187 @@
+{
+  "hero": {
+    "eyebrow": "Global Partner Programme",
+    "titleLine1": "Become A",
+    "titleLine2": "Distributor",
+    "subtitle": "Bring Promolecules™ sports nutrition to gyms and supplement stores in your city.",
+    "applyNow": "Apply Now",
+    "exploreProducts": "Explore Products"
+  },
+  "banner": "Don't Miss Out! Join Promolecules Now",
+  "products": {
+    "heading": "Our Products",
+    "addToEnquiry": "Add To Enquiry",
+    "added": "Added",
+    "serving": "Serving",
+    "prev": "Previous products",
+    "next": "Next products",
+    "backToRange": "Back To Range",
+    "close": "Close",
+    "details": {
+      "father-of-insane": "High-stimulant pre-workout for explosive energy, intense focus and powerful workouts. Ask about available flavours and mixed-flavour case options.",
+      "warflex": "High-stimulant pre-workout with a testosterone-support formula for intense training sessions. Ask about flavour availability and bulk order options.",
+      "thermo-nuke-xt": "Advanced thermogenic formula designed to support fat-loss goals, energy and appetite management. Ask about pack sizes and wholesale pricing.",
+      "inopower-r": "Stimulant-free ATP booster designed to support endurance and workout performance. Ask about available flavours and case quantities.",
+      "hydrapump": "Liquid glycerol with electrolytes and L-Citrulline in a 31-serving bottle. Ask about available flavours and mixed-flavour case options.",
+      "creatine-monohydrate": "100% pure creatine monohydrate to support strength, power and muscle performance. Ask about available pack sizes and bulk order pricing."
+    }
+  },
+  "brochure": {
+    "title": "Explore Our Product Brochure",
+    "subtitle": "See the full supplement range with product details, ingredients and performance formulas.",
+    "view": "View Brochure",
+    "download": "Download PDF",
+    "href": "/Promolecules_Catalog_New_QR_compressed.pdf"
+  },
+  "claim": {
+    "eyebrow": "Our Claim",
+    "titleLine1": "Peak Performance In",
+    "titleLine2Start": "Every",
+    "titleLine2Highlight": "Scoop",
+    "text": "Too many pre-workouts give inconsistent results and pack each serving with filler. Promolecules removes the filler and uses clinically dosed ingredients in formulas built to maximise performance. Our formula is engineered to deliver explosive results, sharper focus and energy, better endurance and longer-lasting muscle pumps, so you perform better from the first set to the last."
+  },
+  "shift": {
+    "eyebrow": "The Biological Shift",
+    "titleStart": "The",
+    "titleHighlight": "Biological",
+    "titleEnd": "Shift",
+    "subtitle": "Three precise levels intended to take you from warm-up to peak performance and keep you working harder until the end of the session.",
+    "steps": [
+      {
+        "title": "Instant Energy & Mental Focus",
+        "text": "Experience a rapid increase in workout energy and mental clarity in a matter of minutes. Our advanced formula helps you to stay focused, motivated, disciplined, and ready to perform without unnecessary distractions."
+      },
+      {
+        "title": "Highest Strength & Workout Intensity",
+        "text": "Unfold higher strength, endurance, and training intensity. Survive heavy weight lifts, high-intensity workouts, and demanding sessions with booster energy and performance."
+      },
+      {
+        "title": "Long-Lasting Performance",
+        "text": "Master long-lasting energy, intense muscle pumps, and improved concentration during your workout. This formula is engineered to keep you going longer during your training session without the crash of typical pre-workouts."
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "What Our Partners Say",
+    "titleLine1": "Real Partners Real",
+    "titleLine2": "Growth",
+    "subtitle": "Hear from distributors and store owners who grow their business with Promolecules™ products.",
+    "prev": "Previous testimonials",
+    "next": "Next testimonials",
+    "items": [
+      {
+        "rating": 5,
+        "quote": "Easy onboarding, strong brand value and fast-moving products. Highly recommended!",
+        "name": "Aditya Singh",
+        "role": "Distributor",
+        "country": "India"
+      },
+      {
+        "rating": 5,
+        "quote": "Easy onboarding, strong brand value and fast-moving products. Highly recommended!",
+        "name": "Aditya Singh",
+        "role": "Distributor",
+        "country": "India"
+      },
+      {
+        "rating": 5,
+        "quote": "Easy onboarding, strong brand value and fast-moving products. Highly recommended!",
+        "name": "Aditya Singh",
+        "role": "Distributor",
+        "country": "India"
+      }
+    ]
+  },
+  "videos": {
+    "title": [
+      {
+        "text": "Real"
+      },
+      {
+        "text": "Voices",
+        "mark": true
+      },
+      {
+        "text": "From Real"
+      },
+      {
+        "text": "Athletes",
+        "mark": true
+      }
+    ],
+    "subtitle": "No scripts. No paid actors. Just genuine reactions from athletes, bodybuilders, and fitness enthusiasts who train with Promolecules.",
+    "items": [
+      {
+        "src": "/Videos/Father of all preworkouts.mp4",
+        "title": "Father of All Pre-Workouts"
+      },
+      {
+        "src": "/Videos/Father of iNSANE GYM.mp4",
+        "title": "Father of Insane in the Gym"
+      },
+      {
+        "src": "/Videos/High stim for lifters.mp4",
+        "title": "High Stim for Lifters"
+      }
+    ]
+  },
+  "form": {
+    "eyebrow": "Get In Touch",
+    "titleLine1": "Bring Us To Your",
+    "titleLine2": "Country",
+    "description": "Partner with Promolecules™ and bring premium sports nutrition to gyms and supplement stores in your region.",
+    "heading": "Start Today",
+    "subheading": "Fill the form below and our team will get in touch with you shortly.",
+    "name": "Full Name",
+    "namePlaceholder": "Enter your name",
+    "phone": "Mobile Number",
+    "phonePlaceholder": "Enter your mobile number",
+    "country": "Country",
+    "countryPlaceholder": "Enter your country name or select",
+    "business": "Business Name",
+    "businessPlaceholder": "Enter your business name",
+    "email": "Email",
+    "emailPlaceholder": "Enter your email address",
+    "products": "Products Of Interest",
+    "message": "Additional Details",
+    "optional": "Optional",
+    "messagePlaceholder": "Type what you want to ask",
+    "submit": "Submit And Get Started",
+    "sending": "Sending...",
+    "phoneInvalid": "Please enter a valid mobile number.",
+    "productsRequired": "Please select at least one product of interest.",
+    "success": "Thank you! Our team will contact you soon.",
+    "error": "Something went wrong. Please try again or email info@promolecules.com."
+  },
+  "faq": {
+    "eyebrow": "Frequently Asked Questions",
+    "titleLine1": "Quick Answers To Your",
+    "titleLine2": "Questions",
+    "subtitle": "Find answers to the most common questions about partnering with Promolecules.",
+    "items": [
+      {
+        "q": "How can I become a Promolecules distributor?",
+        "a": "Fill out the distributor enquiry form with your business details. Our team will connect with you to discuss the onboarding process and business opportunities."
+      },
+      {
+        "q": "What is the minimum order quantity (MOQ)?",
+        "a": "Minimum order quantities may vary depending on the product and location. Contact our team for product-wise order requirements."
+      },
+      {
+        "q": "What profit margins can I expect?",
+        "a": "Get in touch with our team to explore distributor pricing, profit margins and volume-based offers."
+      },
+      {
+        "q": "Can I order multiple products and flavours together?",
+        "a": "Discuss mixed-product orders and flavour combinations with our team to build an inventory that suits your local market."
+      },
+      {
+        "q": "Does Promolecules provide marketing and promotional support?",
+        "a": "Our team can guide you through available marketing materials, promotional campaigns and product education to help grow your business."
+      }
+    ],
+    "ctaTitle": "Ready to grow with Promolecules?",
+    "ctaText": "Become a Distributor Today.",
+    "ctaButton": "Apply Now"
+  }
+}
