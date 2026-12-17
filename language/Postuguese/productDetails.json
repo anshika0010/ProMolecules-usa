@@ -2000,377 +2000,378 @@
       ]
     },
     {
-      "id": 6,
-      "slug": "creatine-monohydrate",
-      "name": "Creatina Monohidratada",
-      "category": "CREATINE",
-      "title": "Promolecules Creatina Monohidratada Micronizada 100% Pura | 5g por Dose | 64 Doses | 320g | Sem Sabor",
-      "description": "Eleve os seus treinos a um novo nível com a Creatina Monohidratada Micronizada 100% Pura da Promolecules. Desenvolvida com uma fórmula de ingrediente único, fornece 5g de creatina micronizada por dose para ajudar a aumentar a força muscular, a potência e o desempenho físico. Sem sabor e fácil de misturar com a sua bebida preferida, é uma forma simples de complementar a sua rotina diária de exercício físico e condição física.",
-      "seo": {
-        "title": "Creatina Monohidratada Promolecules 320g | 64 Doses",
-        "description": "Compre a Creatina Monohidratada Micronizada 100% Pura da Promolecules. Obtenha 5g por dose, 64 doses e uma fórmula sem sabor, com um único ingrediente, para a sua rotina de treino.",
-        "canonical": "https://www.promolecules.com/product/creatine-monohydrate/",
-        "og": {
-          "title": "Creatina Monohidratada Promolecules 320g | 64 Doses",
-          "type": "website",
-          "image": "https://www.promolecules.com/logo.webp",
-          "locale": "AE-DU",
-          "site_name": "Promolecules",
-          "description": "Creatina Monohidratada Micronizada 100% Pura com 5g por dose. 64 doses, sem sabor e sem ingredientes adicionais.",
-          "url": "https://www.promolecules.com/product/creatine-monohydrate/"
-        },
-        "author": "Promolecules",
-        "geo": {
-          "region": "AE-DU",
-          "placename": "Dubai"
-        },
-        "language": "pt-PT",
-        "robots": "index,follow",
-        "twitter": {
-          "card": "summary_large_image",
-          "site": "Promolecules",
-          "title": "Creatina Monohidratada Promolecules 320g | 64 Doses",
-          "description": "Creatina Monohidratada Micronizada 100% Pura com 5g por dose. 64 doses, sem sabor e sem ingredientes adicionais.",
-          "image": "https://www.promolecules.com/logo.webp"
-        },
-        "ldjson": {
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          "name": "Promolecules",
-          "url": "https://www.promolecules.com/",
-          "logo": "https://www.promolecules.com/logo.webp",
-          "sameAs": [
-            "https://www.instagram.com/promolecules/",
-            "https://www.threads.com/@promolecules",
-            "https://x.com/promolecules",
-            "https://in.pinterest.com/promolecules/",
-            "https://www.youtube.com/@Promolecules",
-            "https://www.facebook.com/promolecules.official"
-          ],
-          "contactPoint": [
-            {
-              "@type": "ContactPoint",
-              "contactType": "apoio ao cliente",
-              "email": "contact@promolecules.com"
-            }
-          ]
+  "id": 6,
+  "slug": "creatine-monohydrate",
+  "name": "Creatina Monohidratada",
+  "category": "CREATINE",
+  "title": "Promolecules Creatina Monohidratada Micronizada 100% Pura | 5g por Dose | 64 Doses | 320g | Sem Sabor",
+  "description": "Leve seus treinos a um novo nível com a Creatina Monohidratada Micronizada 100% Pura da Promolecules. Desenvolvida com uma fórmula de ingrediente único, fornece 5g de creatina micronizada por dose para ajudar a aumentar a força muscular, a potência e o desempenho físico. Sem sabor e fácil de misturar à sua bebida preferida, é uma maneira simples de complementar sua rotina diária de exercícios e condicionamento físico.",
+  "seo": {
+    "title": "Creatina Monohidratada Promolecules 320g | 64 Doses",
+    "description": "Compre a Creatina Monohidratada Micronizada 100% Pura da Promolecules. Tenha 5g por dose, 64 doses por embalagem e uma fórmula sem sabor, com ingrediente único, para sua rotina de treinos.",
+    "canonical": "https://www.promolecules.com/product/creatine-monohydrate/",
+    "og": {
+      "title": "Creatina Monohidratada Promolecules 320g | 64 Doses",
+      "type": "website",
+      "image": "https://www.promolecules.com/logo.webp",
+      "locale": "AE-DU",
+      "site_name": "Promolecules",
+      "description": "Creatina Monohidratada Micronizada 100% Pura com 5g por dose. 64 doses, sem sabor e sem ingredientes adicionais.",
+      "url": "https://www.promolecules.com/product/creatine-monohydrate/"
+    },
+    "author": "Promolecules",
+    "geo": {
+      "region": "AE-DU",
+      "placename": "Dubai"
+    },
+    "language": "pt-BR",
+    "robots": "index,follow",
+    "twitter": {
+      "card": "summary_large_image",
+      "site": "Promolecules",
+      "title": "Creatina Monohidratada Promolecules 320g | 64 Doses",
+      "description": "Creatina Monohidratada Micronizada 100% Pura com 5g por dose. 64 doses, sem sabor e sem ingredientes adicionais.",
+      "image": "https://www.promolecules.com/logo.webp"
+    },
+    "ldjson": {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Promolecules",
+      "url": "https://www.promolecules.com/",
+      "logo": "https://www.promolecules.com/logo.webp",
+      "sameAs": [
+        "https://www.instagram.com/promolecules/",
+        "https://www.threads.com/@promolecules",
+        "https://x.com/promolecules",
+        "https://in.pinterest.com/promolecules/",
+        "https://www.youtube.com/@Promolecules",
+        "https://www.facebook.com/promolecules.official"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "atendimento ao cliente",
+          "email": "contact@promolecules.com"
         }
-      },
-      "variants": [
-        {
-          "flavour": "Sem Sabor",
-          "size": "320g",
-          "price": 20,
-          "image": "/Promolecules/creatine/front.webp"
-        }
-      ],
-      "discounted": 0,
-      "images": [
-        "/Promolecules/creatine/front.webp",
-        "/Promolecules/creatine/back.webp",
-        "/Promolecules/creatine/creatine 1.webp",
-        "/Promolecules/creatine/creatine 2.webp",
-        "/Promolecules/creatine/creatine 3.webp",
-        "/Promolecules/creatine/creatine 5.webp"
-      ],
-      "featuredimg": "/Promolecules/creatine/front.webp",
-      "servings": [
-        {
-          "size": "320g (64 Doses)",
-          "price": 20
-        }
-      ],
-      "keyBenefits": [
-        "Ajuda a aumentar a força muscular",
-        "Ajuda a melhorar a potência física",
-        "Contribui para o desempenho durante exercícios de alta intensidade",
-        "Fornece 5g de creatina pura por dose",
-        "Micronizada para facilitar a mistura",
-        "Ajuda a melhorar o desempenho nos treinos diários"
-      ],
-      "whychooseus": [
-        "Creatina Monohidratada 100% Pura",
-        "Fórmula com um único ingrediente",
-        "5g de creatina por dose",
-        "Fórmula em pó micronizado",
-        "Sem ingredientes adicionais",
-        "64 doses práticas por embalagem"
-      ],
-      "howToUse": "Misture uma dose de 5g com água ou com a sua bebida preferida. Mexa ou agite bem e consuma de imediato. Siga as instruções de utilização indicadas na embalagem do produto.",
-      "whatToAvoid": [
-        "Não exceda a quantidade de consumo recomendada.",
-        "Não utilize se tiver alergia ou sensibilidade a qualquer um dos ingredientes.",
-        "Consulte um profissional de saúde em caso de gravidez ou amamentação.",
-        "Consulte um profissional de saúde se estiver a tomar medicamentos ou tiver algum problema de saúde preexistente, especialmente relacionado com os rins.",
-        "Mantenha fora do alcance das crianças.",
-        "Conserve num local fresco e seco, longe do calor e da luz solar direta.",
-        "Mantenha a embalagem bem fechada após a utilização.",
-        "Não consuma se o selo de segurança do produto estiver danificado."
-      ],
-      "whoShouldUse": [
-        "Adultos saudáveis com 18 anos ou mais",
-        "Praticantes de musculação",
-        "Atletas e profissionais do desporto",
-        "Pessoas que praticam treino de força e resistência",
-        "Praticantes de halterofilismo e powerlifting",
-        "Pessoas que estão a iniciar-se no mundo do exercício físico",
-        "Pessoas que realizam exercícios de alta intensidade",
-        "Pessoas ativas que pretendem melhorar a força e a potência muscular"
-      ],
-      "safetyInformation": [
-        "Destinado a adultos saudáveis com 18 anos ou mais.",
-        "Consulte um profissional de saúde antes de utilizar em caso de gravidez, amamentação, toma de medicamentos ou existência de problemas de saúde, especialmente relacionados com os rins.",
-        "Utilize apenas de acordo com as instruções e respeite a quantidade de consumo recomendada.",
-        "Interrompa a utilização caso ocorra alguma reação adversa.",
-        "Mantenha fora do alcance das crianças.",
-        "Conserve num local fresco e seco, longe do calor e da luz solar direta.",
-        "Mantenha a embalagem bem fechada após a utilização.",
-        "Utilize sempre um utensílio limpo e seco.",
-        "Não consuma se o selo de segurança do produto estiver danificado."
-      ],
-      "faqs": [
-        {
-          "question": "O que é a Creatina Monohidratada Promolecules?",
-          "answer": "A Creatina Monohidratada Promolecules é um suplemento de creatina micronizada 100% pura, desenvolvido para ajudar a melhorar a força muscular, a potência e o desempenho físico durante os treinos."
-        },
-        {
-          "question": "Quanta creatina contém cada dose?",
-          "answer": "Cada dose fornece 5g (5.000mg) de creatina monohidratada micronizada."
-        },
-        {
-          "question": "Quantas doses contém uma embalagem?",
-          "answer": "Cada embalagem de 320g contém 64 doses de 5g cada."
-        },
-        {
-          "question": "A Creatina Promolecules tem sabor?",
-          "answer": "Não. Tem uma fórmula sem sabor, o que facilita a mistura com água ou com a sua bebida preferida."
-        },
-        {
-          "question": "O produto contém ingredientes adicionais?",
-          "answer": "Não. Tem uma fórmula de ingrediente único, composta por 100% de creatina monohidratada micronizada, sem ingredientes adicionais."
-        },
-        {
-          "question": "Como devo tomar a Creatina Promolecules?",
-          "answer": "Misture uma dose de 5g com água ou com a sua bebida preferida. Mexa ou agite bem e consuma de imediato. Siga as instruções indicadas na embalagem do produto."
-        },
-        {
-          "question": "Os principiantes podem tomar creatina?",
-          "answer": "Sim. Adultos saudáveis com 18 anos ou mais que estejam a começar a praticar exercício físico podem incluir a creatina na sua rotina alimentar, desde que sigam as instruções de consumo recomendadas."
-        },
-        {
-          "question": "Posso tomar creatina nos dias de descanso?",
-          "answer": "Sim. A creatina pode ser consumida regularmente tanto nos dias de treino como nos dias de descanso, como parte de uma rotina diária de suplementação."
-        },
-        {
-          "question": "Qual é a melhor altura para tomar creatina?",
-          "answer": "A creatina pode ser consumida numa altura conveniente, de acordo com a sua rotina diária. A consistência do consumo diário é mais importante do que uma hora específica."
-        },
-        {
-          "question": "A creatina ajuda a melhorar a força muscular?",
-          "answer": "A suplementação com creatina pode ajudar a melhorar a força e a potência muscular, especialmente durante exercícios repetidos de alta intensidade."
-        },
-        {
-          "question": "É necessário fazer uma fase de saturação?",
-          "answer": "Não. Uma fase de saturação não é essencial. Pode seguir uma rotina diária consistente de consumo de 5g."
-        },
-        {
-          "question": "Como devo conservar o produto?",
-          "answer": "Conserve num local fresco e seco, longe do calor e da luz solar direta. Mantenha a embalagem bem fechada após cada utilização."
-        }
-      ],
-      "reviews": [
-        {
-          "id": 1,
-          "name": "David Coleman",
-          "country": "Estados Unidos",
-          "des": "Fácil de misturar e prática para incluir na minha rotina diária de exercício físico. Uma fórmula de creatina simples."
-        },
-        {
-          "id": 2,
-          "name": "Rajat Malhotra",
-          "country": "Índia",
-          "des": "Gosto da fórmula sem sabor. Mistura-se facilmente com água e adapta-se perfeitamente à minha rotina de treino."
-        },
-        {
-          "id": 3,
-          "name": "Luis Martinez",
-          "country": "Espanha",
-          "des": "Um suplemento de creatina simples, sem ingredientes desnecessários. É exatamente o tipo de fórmula que prefiro."
-        },
-        {
-          "id": 4,
-          "name": "Mohit Yadav",
-          "country": "Índia",
-          "des": "A dose de 5g torna a suplementação diária simples e prática."
-        },
-        {
-          "id": 5,
-          "name": "Alex Grant",
-          "country": "Reino Unido",
-          "des": "Sem sabor e fácil de misturar com o meu batido pós-treino. Uma excelente opção para utilização diária."
-        },
-        {
-          "id": 6,
-          "name": "Rahul Patil",
-          "country": "Índia",
-          "des": "Aprecio a fórmula de ingrediente único. Sem aromas adicionados nem ingredientes desnecessários."
-        },
-        {
-          "id": 7,
-          "name": "Daniel Perez",
-          "country": "México",
-          "des": "Embalagem prática e uma rotina de consumo simples. Fácil de utilizar regularmente."
-        },
-        {
-          "id": 8,
-          "name": "Siddharth Jain",
-          "country": "Índia",
-          "des": "Um excelente complemento para a minha rotina de treino de força. O pó sem sabor é versátil."
-        },
-        {
-          "id": 9,
-          "name": "Omar Ali",
-          "country": "Emirados Árabes Unidos",
-          "des": "Gosto do facto de cada dose fornecer 5g de creatina pura. Simples e direto."
-        },
-        {
-          "id": 10,
-          "name": "Chris Walker",
-          "country": "Estados Unidos",
-          "des": "O pó micronizado é prático e fácil de misturar com a minha bebida preferida."
-        },
-        {
-          "id": 11,
-          "name": "Kunal Thakur",
-          "country": "Índia",
-          "des": "Uma excelente apresentação para utilização diária. A embalagem de 320g oferece uma boa quantidade de doses."
-        },
-        {
-          "id": 12,
-          "name": "Victor Santos",
-          "country": "Brasil",
-          "des": "Prefiro suplementos sem sabor, e este produto adapta-se perfeitamente à minha rotina nutricional diária."
-        },
-        {
-          "id": 13,
-          "name": "James Porter",
-          "country": "Reino Unido",
-          "des": "Sem fórmulas complicadas, apenas creatina monohidratada micronizada. Exatamente o que procurava."
-        },
-        {
-          "id": 14,
-          "name": "Rohit Das",
-          "country": "Índia",
-          "des": "Fácil de dosear e prática para consumir todos os dias. Adapta-se bem ao meu plano de treino."
-        },
-        {
-          "id": 15,
-          "name": "Carlos Rivera",
-          "country": "México",
-          "des": "O sabor neutro facilita a mistura com água ou com um batido de proteína."
-        },
-        {
-          "id": 16,
-          "name": "Ahmed Farooq",
-          "country": "Emirados Árabes Unidos",
-          "des": "Uma opção simples de creatina para a minha rotina habitual no ginásio. Gosto da sua composição simples."
-        },
-        {
-          "id": 17,
-          "name": "Aditya Menon",
-          "country": "Índia",
-          "des": "A dose de 5g é prática, e a fórmula sem sabor oferece maior flexibilidade."
-        },
-        {
-          "id": 18,
-          "name": "Mark Lewis",
-          "country": "Canadá",
-          "des": "Uma boa apresentação de creatina para utilização diária. Fácil de incluir no meu plano de nutrição desportiva."
-        },
-        {
-          "id": 19,
-          "name": "Rahul Sinha",
-          "country": "Índia",
-          "des": "Gosto da simplicidade de ter apenas um ingrediente e uma dose claramente definida."
-        },
-        {
-          "id": 20,
-          "name": "Jake Turner",
-          "country": "Austrália",
-          "des": "Embalagem prática de 320g com 64 doses. Uma opção conveniente para manter uma rotina diária consistente."
-        },
-        {
-          "id": 21,
-          "name": "Arjun Patel",
-          "country": "Índia",
-          "des": "Adapta-se perfeitamente à minha rotina de treino com pesos. O pó é fácil de misturar."
-        },
-        {
-          "id": 22,
-          "name": "Daniel Costa",
-          "country": "Portugal",
-          "des": "Aprecio a fórmula pura de creatina monohidratada, sem ingredientes adicionais."
-        },
-        {
-          "id": 23,
-          "name": "Sahil Gupta",
-          "country": "Índia",
-          "des": "Um complemento prático para a minha rotina diária de exercício físico. A fórmula sem sabor é uma vantagem."
-        },
-        {
-          "id": 24,
-          "name": "George Ivanov",
-          "country": "Bulgária",
-          "des": "Um produto simples, com uma composição clara e uma quantidade prática por dose."
-        },
-        {
-          "id": 25,
-          "name": "Naveen Kumar",
-          "country": "Índia",
-          "des": "Fácil de incluir na minha alimentação após o treino. Gosto da fórmula com 100% de creatina."
-        },
-        {
-          "id": 26,
-          "name": "Tom Hughes",
-          "country": "Reino Unido",
-          "des": "Micronizada e sem sabor, o que facilita a mistura com outras bebidas."
-        },
-        {
-          "id": 27,
-          "name": "Imran Sheikh",
-          "country": "Paquistão",
-          "des": "A embalagem com 64 doses é prática para manter uma rotina consistente de suplementação."
-        },
-        {
-          "id": 28,
-          "name": "Miguel Lopez",
-          "country": "Espanha",
-          "des": "Gosto da abordagem simples, sem excessos. Creatina monohidratada pura, sem aromas adicionados."
-        },
-        {
-          "id": 29,
-          "name": "Akash Sharma",
-          "country": "Índia",
-          "des": "Um suplemento de creatina prático para quem segue uma rotina regular de treino de força."
-        },
-        {
-          "id": 30,
-          "name": "Kevin Hall",
-          "country": "Estados Unidos",
-          "des": "Fórmula simples, dose prática e pó versátil sem sabor. Um excelente complemento para a minha rotina diária."
-        }
-      ],
-      "supplementFacts": {
-        "servingSize": "5g",
-        "servingsPerContainer": "64",
-        "nutrients": [
-          {
-            "name": "Creatina Monohidratada",
-            "amount": "5.000mg"
-          }
-        ]
-      },
-      "supplementFactsImage": "/Promolecules/creatine/back.webp"
+      ]
     }
+  },
+  "variants": [
+    {
+      "flavour": "Sem Sabor",
+      "size": "320g",
+      "price": 20,
+      "image": "/Promolecules/creatine/front.webp"
+    }
+  ],
+  "discounted": 0,
+  "images": [
+    "/Promolecules/creatine/front.webp",
+    "/Promolecules/creatine/back.webp",
+    "/Promolecules/creatine/creatine 1.webp",
+    "/Promolecules/creatine/creatine 2.webp",
+    "/Promolecules/creatine/creatine 3.webp",
+    "/Promolecules/creatine/creatine 5.webp"
+  ],
+  "featuredimg": "/Promolecules/creatine/front.webp",
+  "servings": [
+    {
+      "size": "320g (64 Doses)",
+      "price": 20
+    }
+  ],
+  "keyBenefits": [
+    "Ajuda a aumentar a força muscular",
+    "Ajuda a melhorar a potência física",
+    "Contribui para o desempenho durante exercícios de alta intensidade",
+    "Fornece 5g de creatina pura por dose",
+    "Micronizada para facilitar a mistura",
+    "Ajuda a melhorar o desempenho nos treinos diários"
+  ],
+  "whychooseus": [
+    "Creatina Monohidratada 100% Pura",
+    "Fórmula com ingrediente único",
+    "5g de creatina por dose",
+    "Fórmula em pó micronizado",
+    "Sem ingredientes adicionais",
+    "64 doses práticas por embalagem"
+  ],
+  "howToUse": "Misture uma dose de 5g com água ou com sua bebida preferida. Mexa ou agite bem e consuma imediatamente. Siga as instruções de uso indicadas na embalagem do produto.",
+  "whatToAvoid": [
+    "Não exceda a quantidade de consumo recomendada.",
+    "Não use se tiver alergia ou sensibilidade a qualquer um dos ingredientes.",
+    "Consulte um profissional de saúde em caso de gravidez ou amamentação.",
+    "Consulte um profissional de saúde se estiver tomando medicamentos ou tiver algum problema de saúde preexistente, especialmente relacionado aos rins.",
+    "Mantenha fora do alcance de crianças.",
+    "Armazene em local fresco e seco, longe do calor e da luz solar direta.",
+    "Mantenha a embalagem bem fechada após o uso.",
+    "Não consuma se o lacre de segurança do produto estiver danificado."
+  ],
+  "whoShouldUse": [
+    "Adultos saudáveis com 18 anos ou mais",
+    "Praticantes de musculação",
+    "Atletas e profissionais do esporte",
+    "Pessoas que praticam treinamento de força e resistência",
+    "Praticantes de levantamento de peso e powerlifting",
+    "Pessoas que estão começando a praticar exercícios físicos",
+    "Pessoas que realizam exercícios de alta intensidade",
+    "Pessoas ativas que desejam melhorar a força e a potência muscular"
+  ],
+  "safetyInformation": [
+    "Indicado para adultos saudáveis com 18 anos ou mais.",
+    "Consulte um profissional de saúde antes de usar em caso de gravidez, amamentação, uso de medicamentos ou problemas de saúde, especialmente relacionados aos rins.",
+    "Use somente conforme as instruções e respeite a quantidade de consumo recomendada.",
+    "Interrompa o uso caso ocorra alguma reação adversa.",
+    "Mantenha fora do alcance de crianças.",
+    "Armazene em local fresco e seco, longe do calor e da luz solar direta.",
+    "Mantenha a embalagem bem fechada após o uso.",
+    "Utilize sempre um utensílio limpo e seco.",
+    "Não consuma se o lacre de segurança do produto estiver danificado."
+  ],
+  "faqs": [
+    {
+      "question": "O que é a Creatina Monohidratada Promolecules?",
+      "answer": "A Creatina Monohidratada Promolecules é um suplemento de creatina micronizada 100% pura, desenvolvido para ajudar a melhorar a força muscular, a potência e o desempenho físico durante os treinos."
+    },
+    {
+      "question": "Quanto de creatina há em cada dose?",
+      "answer": "Cada dose fornece 5g (5.000mg) de creatina monohidratada micronizada."
+    },
+    {
+      "question": "Quantas doses há em uma embalagem?",
+      "answer": "Cada embalagem de 320g contém 64 doses de 5g cada."
+    },
+    {
+      "question": "A Creatina Promolecules tem sabor?",
+      "answer": "Não. Sua fórmula não tem sabor, o que facilita a mistura com água ou com sua bebida preferida."
+    },
+    {
+      "question": "O produto contém ingredientes adicionais?",
+      "answer": "Não. É uma fórmula de ingrediente único, composta por 100% de creatina monohidratada micronizada, sem ingredientes adicionais."
+    },
+    {
+      "question": "Como devo tomar a Creatina Promolecules?",
+      "answer": "Misture uma dose de 5g com água ou com sua bebida preferida. Mexa ou agite bem e consuma imediatamente. Siga as instruções indicadas na embalagem do produto."
+    },
+    {
+      "question": "Iniciantes podem tomar creatina?",
+      "answer": "Sim. Adultos saudáveis com 18 anos ou mais que estejam começando a praticar exercícios físicos podem incluir a creatina em sua rotina alimentar, desde que sigam as instruções de consumo recomendadas."
+    },
+    {
+      "question": "Posso tomar creatina nos dias de descanso?",
+      "answer": "Sim. A creatina pode ser consumida regularmente tanto nos dias de treino quanto nos dias de descanso, como parte de uma rotina diária de suplementação."
+    },
+    {
+      "question": "Qual é o melhor horário para tomar creatina?",
+      "answer": "A creatina pode ser consumida em um horário conveniente, de acordo com sua rotina diária. A consistência do consumo diário é mais importante do que um horário específico."
+    },
+    {
+      "question": "A creatina ajuda a melhorar a força muscular?",
+      "answer": "A suplementação com creatina pode ajudar a melhorar a força e a potência muscular, especialmente durante exercícios repetidos de alta intensidade."
+    },
+    {
+      "question": "É necessário fazer uma fase de saturação?",
+      "answer": "Não. Uma fase de saturação não é essencial. Você pode seguir uma rotina diária consistente de consumo de 5g."
+    },
+    {
+      "question": "Como devo armazenar o produto?",
+      "answer": "Armazene em local fresco e seco, longe do calor e da luz solar direta. Mantenha a embalagem bem fechada após cada uso."
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "name": "David Coleman",
+      "country": "Estados Unidos",
+      "des": "Fácil de misturar e prática para incluir na minha rotina diária de exercícios. Uma fórmula de creatina simples."
+    },
+    {
+      "id": 2,
+      "name": "Rajat Malhotra",
+      "country": "Índia",
+      "des": "Gosto da fórmula sem sabor. Mistura facilmente com água e combina perfeitamente com minha rotina de treinos."
+    },
+    {
+      "id": 3,
+      "name": "Luis Martinez",
+      "country": "Espanha",
+      "des": "Um suplemento de creatina simples, sem ingredientes desnecessários. É exatamente o tipo de fórmula que prefiro."
+    },
+    {
+      "id": 4,
+      "name": "Mohit Yadav",
+      "country": "Índia",
+      "des": "A dose de 5g torna a suplementação diária simples e prática."
+    },
+    {
+      "id": 5,
+      "name": "Alex Grant",
+      "country": "Reino Unido",
+      "des": "Sem sabor e fácil de misturar ao meu shake pós-treino. Uma ótima opção para o uso diário."
+    },
+    {
+      "id": 6,
+      "name": "Rahul Patil",
+      "country": "Índia",
+      "des": "Gosto da fórmula de ingrediente único. Sem aromas adicionados nem ingredientes desnecessários."
+    },
+    {
+      "id": 7,
+      "name": "Daniel Perez",
+      "country": "México",
+      "des": "Embalagem prática e rotina de consumo simples. Fácil de usar regularmente."
+    },
+    {
+      "id": 8,
+      "name": "Siddharth Jain",
+      "country": "Índia",
+      "des": "Um ótimo complemento para minha rotina de treino de força. O pó sem sabor é versátil."
+    },
+    {
+      "id": 9,
+      "name": "Omar Ali",
+      "country": "Emirados Árabes Unidos",
+      "des": "Gosto do fato de cada dose fornecer 5g de creatina pura. Simples e direto."
+    },
+    {
+      "id": 10,
+      "name": "Chris Walker",
+      "country": "Estados Unidos",
+      "des": "O pó micronizado é prático e fácil de misturar à minha bebida preferida."
+    },
+    {
+      "id": 11,
+      "name": "Kunal Thakur",
+      "country": "Índia",
+      "des": "Uma ótima apresentação para o uso diário. A embalagem de 320g oferece uma boa quantidade de doses."
+    },
+    {
+      "id": 12,
+      "name": "Victor Santos",
+      "country": "Brasil",
+      "des": "Prefiro suplementos sem sabor, e este produto combina perfeitamente com minha rotina nutricional diária."
+    },
+    {
+      "id": 13,
+      "name": "James Porter",
+      "country": "Reino Unido",
+      "des": "Sem fórmulas complicadas, apenas creatina monohidratada micronizada. Exatamente o que eu procurava."
+    },
+    {
+      "id": 14,
+      "name": "Rohit Das",
+      "country": "Índia",
+      "des": "Fácil de dosar e prático para consumir todos os dias. Combina bem com meu plano de treinos."
+    },
+    {
+      "id": 15,
+      "name": "Carlos Rivera",
+      "country": "México",
+      "des": "O sabor neutro facilita a mistura com água ou com um shake de proteína."
+    },
+    {
+      "id": 16,
+      "name": "Ahmed Farooq",
+      "country": "Emirados Árabes Unidos",
+      "des": "Uma opção simples de creatina para minha rotina habitual na academia. Gosto da composição descomplicada."
+    },
+    {
+      "id": 17,
+      "name": "Aditya Menon",
+      "country": "Índia",
+      "des": "A dose de 5g é prática, e a fórmula sem sabor oferece mais flexibilidade."
+    },
+    {
+      "id": 18,
+      "name": "Mark Lewis",
+      "country": "Canadá",
+      "des": "Uma boa opção de creatina para o uso diário. Fácil de incluir no meu plano de nutrição esportiva."
+    },
+    {
+      "id": 19,
+      "name": "Rahul Sinha",
+      "country": "Índia",
+      "des": "Gosto da simplicidade de ter apenas um ingrediente e uma quantidade claramente definida por dose."
+    },
+    {
+      "id": 20,
+      "name": "Jake Turner",
+      "country": "Austrália",
+      "des": "Embalagem prática de 320g com 64 doses. Uma opção conveniente para manter uma rotina diária consistente."
+    },
+    {
+      "id": 21,
+      "name": "Arjun Patel",
+      "country": "Índia",
+      "des": "Combina perfeitamente com minha rotina de treino com pesos. O pó é fácil de misturar."
+    },
+    {
+      "id": 22,
+      "name": "Daniel Costa",
+      "country": "Portugal",
+      "des": "Gosto da fórmula pura de creatina monohidratada, sem ingredientes adicionais."
+    },
+    {
+      "id": 23,
+      "name": "Sahil Gupta",
+      "country": "Índia",
+      "des": "Um complemento prático para minha rotina diária de exercícios. A fórmula sem sabor é uma vantagem."
+    },
+    {
+      "id": 24,
+      "name": "George Ivanov",
+      "country": "Bulgária",
+      "des": "Um produto simples, com composição clara e uma quantidade prática por dose."
+    },
+    {
+      "id": 25,
+      "name": "Naveen Kumar",
+      "country": "Índia",
+      "des": "Fácil de incluir na minha alimentação após o treino. Gosto da fórmula com 100% de creatina."
+    },
+    {
+      "id": 26,
+      "name": "Tom Hughes",
+      "country": "Reino Unido",
+      "des": "Micronizada e sem sabor, o que facilita a mistura com outras bebidas."
+    },
+    {
+      "id": 27,
+      "name": "Imran Sheikh",
+      "country": "Paquistão",
+      "des": "A embalagem com 64 doses é prática para manter uma rotina consistente de suplementação."
+    },
+    {
+      "id": 28,
+      "name": "Miguel Lopez",
+      "country": "Espanha",
+      "des": "Gosto da proposta simples, sem excessos. Creatina monohidratada pura, sem aromas adicionados."
+    },
+    {
+      "id": 29,
+      "name": "Akash Sharma",
+      "country": "Índia",
+      "des": "Um suplemento de creatina prático para quem mantém uma rotina regular de treino de força."
+    },
+    {
+      "id": 30,
+      "name": "Kevin Hall",
+      "country": "Estados Unidos",
+      "des": "Fórmula simples, dose prática e pó versátil sem sabor. Um ótimo complemento para minha rotina diária."
+    }
+  ],
+  "supplementFacts": {
+    "servingSize": "5g",
+    "servingsPerContainer": "64",
+    "nutrients": [
+      {
+        "name": "Creatina Monohidratada",
+        "amount": "5.000mg"
+      }
+    ]
+  },
+  "supplementFactsImage": "/Promolecules/creatine/back.webp"
+}
+
   ]
 }

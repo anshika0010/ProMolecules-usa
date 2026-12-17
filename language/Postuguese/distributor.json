@@ -1,0 +1,236 @@
+{
+  "hero": {
+    "eyebrow": "Programa Global de Parceiros",
+    "titleLine1": "Seja um",
+    "titleLine2": "Distribuidor",
+    "subtitle": "Leve os produtos de nutrição esportiva Promolecules™ para academias e lojas de suplementos da sua cidade.",
+    "applyNow": "Candidate-se agora",
+    "exploreProducts": "Conheça os produtos"
+  },
+  "banner": "Não perca esta oportunidade! Junte-se à Promolecules agora mesmo.",
+  "products": {
+    "heading": "Nossos produtos",
+    "addToEnquiry": "Adicionar à consulta",
+    "added": "Adicionado",
+    "serving": "Dose",
+    "prev": "Produtos anteriores",
+    "next": "Próximos produtos",
+    "backToRange": "Voltar à linha de produtos",
+    "close": "Fechar",
+    "details": {
+      "father-of-insane": "Pré-treino com alta concentração de estimulantes, desenvolvido para proporcionar energia explosiva, foco intenso e treinos potentes. Consulte nossa equipe sobre os sabores disponíveis e as opções de pedidos de caixas com sabores variados.",
+      "warflex": "Pré-treino com alta concentração de estimulantes e fórmula de suporte à testosterona, desenvolvido para sessões de treino intensas. Consulte nossa equipe sobre os sabores disponíveis e as opções de pedidos no atacado.",
+      "thermo-nuke-xt": "Fórmula termogênica avançada, desenvolvida para auxiliar nos objetivos de perda de gordura, nos níveis de energia e no controle do apetite. Consulte nossa equipe sobre os tamanhos das embalagens e os preços para atacado.",
+      "inopower-r": "Potencializador de ATP sem estimulantes, desenvolvido para auxiliar na resistência e no desempenho durante os exercícios. Consulte nossa equipe sobre os sabores disponíveis e as quantidades por caixa.",
+      "hydrapump": "Glicerol líquido com eletrólitos e L-Citrulline, em uma embalagem com 31 doses. Consulte nossa equipe sobre os sabores disponíveis e as opções de pedidos de caixas com sabores variados.",
+      "creatine-monohydrate": "Creatina monohidratada 100% pura, para auxiliar na força, na potência e no desempenho muscular. Consulte nossa equipe sobre os tamanhos de embalagem disponíveis e os preços para pedidos no atacado."
+    }
+  },
+  "brochure": {
+    "title": "Conheça nosso catálogo de produtos",
+    "subtitle": "Conheça toda a nossa linha de suplementos, incluindo informações sobre os produtos, ingredientes e fórmulas voltadas para o desempenho.",
+    "view": "Ver catálogo",
+    "download": "Baixar PDF",
+    "href": "/brochure/Promolecules_Catalog_Portuguese.pdf"
+  },
+  "claim": {
+    "eyebrow": "Nosso compromisso",
+    "titleLine1": "Desempenho máximo em",
+    "titleLine2Start": "cada",
+    "titleLine2Highlight": "dose",
+    "text": "Muitos pré-treinos oferecem resultados inconsistentes e incluem ingredientes de preenchimento desnecessários em cada dose. A Promolecules elimina esses ingredientes e utiliza componentes em dosagens fundamentadas cientificamente, em fórmulas desenvolvidas para maximizar o desempenho. Nossas fórmulas foram criadas para proporcionar energia explosiva, maior foco, melhor resistência e um pump muscular mais duradouro, ajudando você a dar o seu melhor da primeira à última série."
+  },
+  "shift": {
+    "eyebrow": "A transformação biológica",
+    "titleStart": "A",
+    "titleHighlight": "transformação",
+    "titleEnd": "biológica",
+    "subtitle": "Três níveis específicos, desenvolvidos para acompanhar você do aquecimento ao desempenho máximo e ajudar a manter a intensidade até o fim do treino.",
+    "steps": [
+      {
+        "title": "Energia imediata e foco mental",
+        "text": "Sinta um aumento rápido da energia durante o treino e da clareza mental em poucos minutos. Nossa fórmula avançada ajuda você a manter o foco, a motivação e a disciplina, preparando-o para alcançar o melhor desempenho sem distrações desnecessárias."
+      },
+      {
+        "title": "Força máxima e intensidade no treino",
+        "text": "Eleve seus níveis de força, resistência e intensidade nos treinos. Encare levantamentos de cargas pesadas, exercícios de alta intensidade e sessões exigentes com suporte adicional para energia e desempenho."
+      },
+      {
+        "title": "Desempenho duradouro",
+        "text": "Desfrute de energia prolongada, pump muscular intenso e melhor concentração durante todo o treino. Esta fórmula foi desenvolvida para ajudar você a treinar por mais tempo, sem a queda repentina de energia frequentemente associada aos pré-treinos convencionais."
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Parcerias globais",
+    "titleLine1": "A CONFIANÇA DE",
+    "titleLine2": "PARCEIROS DO MUNDO TODO",
+    "subtitle": "Construímos redes de distribuição mais fortes por meio de produtos de qualidade, parcerias de confiança e uma paixão compartilhada pela nutrição esportiva e pelo desempenho.",
+    "prev": "Depoimentos anteriores",
+    "next": "Próximos depoimentos",
+    "items": [
+      {
+        "name": "Michael Anderson",
+        "role": "Distribuidor de nutrição esportiva",
+        "country": "Estados Unidos",
+        "rating": 5,
+        "quote": "A Promolecules apresenta uma abordagem diferenciada para a nutrição esportiva e o desempenho. A diversidade do portfólio de produtos e a forte identidade da marca criam oportunidades interessantes no mercado fitness."
+      },
+      {
+        "name": "Ahmed Al Mansoori",
+        "role": "Varejista de suplementos fitness",
+        "country": "Dubai, Emirados Árabes Unidos",
+        "rating": 4,
+        "quote": "A apresentação premium dos produtos e a filosofia focada em desempenho diferenciam a Promolecules. Valorizamos seu compromisso com a inovação e a qualidade dos produtos."
+      },
+      {
+        "name": "James Mitchell",
+        "role": "Parceiro de distribuição de suplementos",
+        "country": "Reino Unido",
+        "rating": 5,
+        "quote": "A Promolecules tem uma identidade forte no setor de nutrição esportiva. Suas fórmulas especializadas e a variedade de produtos tornam a marca interessante para consumidores exigentes do segmento fitness."
+      },
+      {
+        "name": "Lucas Oliveira",
+        "role": "Distribuidor de nutrição esportiva",
+        "country": "Brasil",
+        "rating": 4,
+        "quote": "Valorizamos a visão da Promolecules, orientada para o desempenho. Seu portfólio oferece uma linha interessante para atletas e entusiastas do fitness."
+      },
+      {
+        "name": "Carlos Rodríguez",
+        "role": "Varejista de suplementos fitness",
+        "country": "Cuba",
+        "rating": 3,
+        "quote": "A Promolecules traz uma identidade renovada ao setor de nutrição esportiva e desempenho. A linha de produtos é interessante e apresenta potencial para expandir sua presença em nosso mercado."
+      },
+      {
+        "name": "Mohammed Rashid",
+        "role": "Parceiro atacadista de suplementos",
+        "country": "Abu Dhabi, Emirados Árabes Unidos",
+        "rating": 5,
+        "quote": "O posicionamento profissional da marca e a diversidade de sua linha de suplementos fazem da Promolecules uma adição interessante ao setor de nutrição esportiva."
+      },
+      {
+        "name": "João Santos",
+        "role": "Varejista de produtos de nutrição esportiva",
+        "country": "Portugal",
+        "rating": 4,
+        "quote": "A Promolecules combina uma identidade forte, orientada para o desempenho, com uma seleção interessante de produtos. Valorizamos sua abordagem moderna à nutrição esportiva."
+      },
+      {
+        "name": "Daniel Foster",
+        "role": "Distribuidor de nutrição fitness",
+        "country": "Estados Unidos",
+        "rating": 5,
+        "quote": "A variedade de suplementos voltados para o desempenho e o posicionamento diferenciado da marca tornam a Promolecules interessante no competitivo setor de nutrição esportiva."
+      },
+      {
+        "name": "Ricardo Ferreira",
+        "role": "Parceiro de distribuição de suplementos",
+        "country": "Brasil",
+        "rating": 3,
+        "quote": "A marca tem um portfólio de produtos interessante e uma identidade claramente orientada para o desempenho. Temos interesse em acompanhar sua evolução e crescimento."
+      },
+      {
+        "name": "William Thompson",
+        "role": "Varejista de suplementos esportivos",
+        "country": "Reino Unido",
+        "rating": 4,
+        "quote": "A Promolecules tem uma visão clara sobre nutrição esportiva e melhoria do desempenho. A diversidade dos produtos e a apresentação premium da marca fazem dela um nome relevante no setor de suplementos."
+      }
+    ]
+  },
+  "videos": {
+    "title": [
+      {
+        "text": "Vozes"
+      },
+      {
+        "text": "autênticas",
+        "mark": true
+      },
+      {
+        "text": "de atletas"
+      },
+      {
+        "text": "reais",
+        "mark": true
+      }
+    ],
+    "subtitle": "Sem roteiros. Sem atores pagos. Apenas reações genuínas de atletas, fisiculturistas e entusiastas do fitness que treinam com os produtos Promolecules.",
+    "items": [
+      {
+        "src": "/Videos/Father of all preworkouts.mp4",
+        "title": "O pai de todos os pré-treinos"
+      },
+      {
+        "src": "/Videos/Father of iNSANE GYM.mp4",
+        "title": "Father of Insane na academia"
+      },
+      {
+        "src": "/Videos/High stim for lifters.mp4",
+        "title": "Estimulante de alta intensidade para praticantes de musculação"
+      }
+    ]
+  },
+  "form": {
+    "eyebrow": "Entre em contato",
+    "titleLine1": "Leve a Promolecules",
+    "titleLine2": "para o seu país",
+    "description": "Torne-se parceiro da Promolecules™ e leve nutrição esportiva premium para academias e lojas de suplementos da sua região.",
+    "heading": "Comece hoje",
+    "subheading": "Preencha o formulário abaixo e nossa equipe entrará em contato em breve.",
+    "name": "Nome completo",
+    "namePlaceholder": "Digite seu nome",
+    "phone": "Número de celular",
+    "phonePlaceholder": "Digite seu número de celular",
+    "country": "País",
+    "countryPlaceholder": "Digite o nome do país ou selecione-o na lista",
+    "business": "Nome da empresa",
+    "businessPlaceholder": "Digite o nome da sua empresa",
+    "email": "E-mail",
+    "emailPlaceholder": "Digite seu endereço de e-mail",
+    "products": "Produtos do seu interesse",
+    "message": "Informações adicionais",
+    "optional": "Opcional",
+    "messagePlaceholder": "Escreva aqui sua solicitação ou dúvida",
+    "submit": "Enviar solicitação e começar",
+    "sending": "Enviando...",
+    "phoneInvalid": "Digite um número de celular válido.",
+    "productsRequired": "Selecione pelo menos um produto do seu interesse.",
+    "success": "Obrigado! Nossa equipe entrará em contato em breve.",
+    "error": "Ocorreu um erro. Tente novamente ou envie um e-mail para info@promolecules.com."
+  },
+  "faq": {
+    "eyebrow": "Perguntas frequentes",
+    "titleLine1": "Respostas rápidas para",
+    "titleLine2": "suas dúvidas",
+    "subtitle": "Encontre respostas para as perguntas mais frequentes sobre como se tornar um parceiro da Promolecules.",
+    "items": [
+      {
+        "q": "Como posso me tornar um distribuidor da Promolecules?",
+        "a": "Preencha o formulário de contato para distribuidores com os dados da sua empresa. Nossa equipe entrará em contato para explicar o processo de adesão e as oportunidades comerciais."
+      },
+      {
+        "q": "Qual é a quantidade mínima de pedido (MOQ)?",
+        "a": "As quantidades mínimas de pedido podem variar de acordo com o produto e a localização. Entre em contato com nossa equipe para conhecer os requisitos específicos de pedido de cada produto."
+      },
+      {
+        "q": "Quais margens de lucro posso esperar?",
+        "a": "Entre em contato com nossa equipe para conhecer os preços para distribuidores, as margens de lucro e as condições especiais de acordo com o volume dos pedidos."
+      },
+      {
+        "q": "Posso pedir vários produtos e sabores juntos?",
+        "a": "Converse com nossa equipe sobre pedidos com produtos variados e combinações de sabores para montar um estoque adequado às necessidades do seu mercado local."
+      },
+      {
+        "q": "A Promolecules oferece suporte de marketing e divulgação?",
+        "a": "Nossa equipe pode fornecer informações sobre os materiais de marketing disponíveis, campanhas promocionais e conteúdos de apresentação dos produtos para ajudar a desenvolver seu negócio."
+      }
+    ],
+    "ctaTitle": "Pronto para crescer com a Promolecules?",
+    "ctaText": "Seja um distribuidor ainda hoje.",
+    "ctaButton": "Candidate-se agora"
+  }
+}
