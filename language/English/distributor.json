@@ -31,7 +31,7 @@
     "subtitle": "See the full supplement range with product details, ingredients and performance formulas.",
     "view": "View Brochure",
     "download": "Download PDF",
-    "href": "/Promolecules_Catalog_New_QR_compressed.pdf"
+   "href": "/brochure/Promolecules_Catalog_English.pdf"
   },
   "claim": {
     "eyebrow": "Our Claim",
@@ -68,27 +68,76 @@
     "subtitle": "Hear from distributors and store owners who grow their business with Promolecules™ products.",
     "prev": "Previous testimonials",
     "next": "Next testimonials",
-    "items": [
+     "items": [
       {
+        "name": "Michael Anderson",
+        "role": "Sports Nutrition Distributor",
+        "country": "USA",
         "rating": 5,
-        "quote": "Easy onboarding, strong brand value and fast-moving products. Highly recommended!",
-        "name": "Aditya Singh",
-        "role": "Distributor",
-        "country": "India"
+        "quote": "Promolecules brings a distinctive approach to performance nutrition. Its diverse product portfolio and strong brand identity create exciting opportunities in the fitness market."
       },
       {
-        "rating": 5,
-        "quote": "Easy onboarding, strong brand value and fast-moving products. Highly recommended!",
-        "name": "Aditya Singh",
-        "role": "Distributor",
-        "country": "India"
+        "name": "Ahmed Al Mansoori",
+        "role": "Fitness Supplement Retailer",
+        "country": "Dubai, UAE",
+        "rating": 4,
+        "quote": "The premium product presentation and performance-focused philosophy make Promolecules stand out. We appreciate its commitment to product innovation and quality."
       },
       {
+        "name": "James Mitchell",
+        "role": "Supplement Distribution Partner",
+        "country": "United Kingdom",
         "rating": 5,
-        "quote": "Easy onboarding, strong brand value and fast-moving products. Highly recommended!",
-        "name": "Aditya Singh",
-        "role": "Distributor",
-        "country": "India"
+        "quote": "Promolecules has a strong identity in the sports nutrition space. Its specialized formulations and product variety make it an interesting brand for serious fitness consumers."
+      },
+      {
+        "name": "Lucas Oliveira",
+        "role": "Sports Nutrition Distributor",
+        "country": "Brazil",
+        "rating": 4,
+        "quote": "We appreciate the performance-driven vision behind Promolecules. The product portfolio offers an exciting range for athletes and fitness enthusiasts."
+      },
+      {
+        "name": "Carlos Rodríguez",
+        "role": "Fitness Supplement Retailer",
+        "country": "Cuba",
+        "rating": 4,
+        "quote": "Promolecules brings a fresh identity to performance nutrition. The product range is interesting, and there is potential to expand its presence in our market."
+      },
+      {
+        "name": "Mohammed Rashid",
+        "role": "Supplement Wholesale Partner",
+        "country": "Abu Dhabi, UAE",
+        "rating": 5,
+        "quote": "The brand's professional positioning and diverse supplement range make it an interesting addition to the sports nutrition industry."
+      },
+      {
+        "name": "João Santos",
+        "role": "Sports Nutrition Retailer",
+        "country": "Portugal",
+        "rating": 4,
+        "quote": "Promolecules combines a strong performance identity with an interesting product selection. We value its approach to modern sports nutrition."
+      },
+      {
+        "name": "Daniel Foster",
+        "role": "Fitness Nutrition Distributor",
+        "country": "USA",
+        "rating": 5,
+        "quote": "The variety of performance supplements and distinctive product positioning make Promolecules an exciting brand within the competitive sports nutrition category."
+      },
+      {
+        "name": "Ricardo Ferreira",
+        "role": "Supplement Distribution Partner",
+        "country": "Brazil",
+        "rating": 3,
+        "quote": "The brand has an interesting product portfolio and a clear performance-oriented identity. We look forward to seeing its continued development."
+      },
+      {
+        "name": "William Thompson",
+        "role": "Sports Supplement Retailer",
+        "country": "United Kingdom",
+        "rating": 4,
+        "quote": "Promolecules has a clear vision for performance nutrition. Its product diversity and premium brand presentation make it a compelling name in the supplement space."
       }
     ]
   },

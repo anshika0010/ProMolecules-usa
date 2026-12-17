@@ -1,0 +1,224 @@
+{
+  "hero": {
+    "eyebrow": "RASMIY DISTRIBUTOR BO‘LING",
+    "titleLine1": "YARATING",
+    "titleLine2": "YUKSAK NATIJALAR MEROSINI",
+    "subtitle": "Promolecules bilan hamkorlik qiling va ilmiy yondashuvga asoslangan sport oziqlanish mahsulotlarini bozoringizdagi sportchilar, fitnes mutaxassislari hamda yuqori natijalarga intiluvchilarga taqdim eting.",
+    "applyNow": "DISTRIBUTOR BO‘LING",
+    "exploreProducts": "MAHSULOTLARNI KO‘RISH"
+  },
+  "banner": "SIZNING BOZORINGIZ. SIZNING TARMOĞINGIZ. BIZNING SPORT OZIQALANISH YECHIMLARIMIZ.",
+  "products": {
+    "heading": "MAHSULOTLARIMIZ",
+    "prev": "Oldingi mahsulotlar",
+    "next": "Keyingi mahsulotlar",
+    "serving": "PORSIYA",
+    "added": "SO‘ROVGA QO‘SHILDI",
+    "addToEnquiry": "SO‘ROVGA QO‘SHISH",
+    "close": "Mahsulot tafsilotlarini yopish",
+    "backToRange": "MAHSULOTLARGA QAYTISH",
+    "details": {}
+  },
+  "brochure": {
+    "title": "MAHSULOTLAR KATALOGIMIZ BILAN TANISHING",
+    "subtitle": "Yuqori natijalarga yo‘naltirilgan oziqlanish mahsulotlarimizning to‘liq assortimentini kashf eting.",
+    "href": "/brochure/Promolecules_Catalog_Uzbek.pdf",
+    "view": "KATALOGNI KO‘RISH",
+    "download": "YUKLAB OLISH"
+  },
+  "claim": {
+    "eyebrow": "PROMOLECULES USTUNLIKLARI",
+    "titleLine1": "YARATILGAN",
+    "titleLine2Start": "KO‘PROQ NATIJANI",
+    "titleLine2Highlight": "TALAB QILUVCHILAR UCHUN",
+    "text": "Biz sport oziqlanishi ilm-fan, sifat va aniq maqsadga asoslanishi kerak, deb hisoblaymiz. Promolecules puxta ishlab chiqilgan formulalar va natijaga yo‘naltirilgan yondashuvni birlashtirib, har bir mashg‘ulotdan ko‘proq natija kutadigan sportchilarni qo‘llab-quvvatlaydi."
+  },
+  "shift": {
+    "eyebrow": "NEGA BIZ BILAN HAMKORLIK QILISH KERAK",
+    "titleStart": "HAMKORLIK",
+    "titleHighlight": "ASOSI",
+    "titleEnd": "BIRGALIKDA O‘SISH UCHUN",
+    "subtitle": "Bu shunchaki distribyutsiya emas. Bu sifat, yuqori natijalar va biznesning uzoq muddatli rivojlanishiga bo‘lgan umumiy intilishdir.",
+    "steps": [
+      {
+        "title": "PREMIUM MAHSULOTLAR ASSORTIMENTI",
+        "text": "Sportchilar, fitnes ixlosmandlari va jiddiy mashg‘ulot muhiti uchun ishlab chiqilgan, yuqori natijalarga yo‘naltirilgan oziqlanish mahsulotlarining keng assortimentidan foydalaning."
+      },
+      {
+        "title": "SIFATGA ASOSLANGAN YONDASHUV",
+        "text": "Ingredientlar shaffofligi, mahsulotlarni ishlab chiqish va barqaror sifat standartlariga e’tibor qaratadigan brend vakili bo‘ling."
+      },
+      {
+        "title": "UZOQ MUDDATLI O‘SISH",
+        "text": "Bozordagi qamrovini kengaytirish va mavqeini mustahkamlashga intiladigan brend bilan distribyutsiya tarmog‘ingizni rivojlantiring."
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "XALQARO HAMKORLIKLAR",
+    "titleLine1": "ISHONCH QOZONGAN",
+    "titleLine2": "XALQARO HAMKORLAR",
+    "subtitle": "Sifatli mahsulotlar, ishonchli hamkorlik va sport oziqlanishiga bo‘lgan umumiy qiziqish orqali yanada mustahkam distribyutsiya tarmoqlarini barpo etamiz.",
+    "prev": "Oldingi fikrlar",
+    "next": "Keyingi fikrlar",
+    "items": [
+      {
+        "name": "Michael Anderson",
+        "role": "Sport oziqlanishi distribyutori",
+        "country": "USA",
+        "rating": 5,
+        "quote": "Promolecules sport oziqlanishiga o‘ziga xos yondashuvni taklif etadi. Turli mahsulotlardan iborat assortiment va kuchli brend qiyofasi fitnes bozorida qiziqarli imkoniyatlar yaratadi."
+      },
+      {
+        "name": "Ahmed Al Mansoori",
+        "role": "Fitnes qo‘shimchalari chakana sotuvchisi",
+        "country": "Dubai, UAE",
+        "rating": 4,
+        "quote": "Mahsulotlarning premium taqdimoti va yuqori natijalarga yo‘naltirilgan falsafasi Promolecules brendini ajratib turadi. Mahsulot innovatsiyasi va sifatiga sodiqligini qadrlaymiz."
+      },
+      {
+        "name": "James Mitchell",
+        "role": "Sport qo‘shimchalari distribyutsiyasi bo‘yicha hamkor",
+        "country": "United Kingdom",
+        "rating": 5,
+        "quote": "Promolecules sport oziqlanishi sohasida kuchli brend qiyofasiga ega. Ixtisoslashtirilgan formulalari va mahsulotlar xilma-xilligi uni jiddiy fitnes iste’molchilari uchun qiziqarli brendga aylantiradi."
+      },
+      {
+        "name": "Lucas Oliveira",
+        "role": "Sport oziqlanishi distribyutori",
+        "country": "Brazil",
+        "rating": 4,
+        "quote": "Promolecules ortidagi yuqori natijalarga yo‘naltirilgan qarashni qadrlaymiz. Mahsulotlar assortimenti sportchilar va fitnes ixlosmandlari uchun jozibador tanlovni taklif etadi."
+      },
+      {
+        "name": "Carlos Rodríguez",
+        "role": "Fitnes qo‘shimchalari chakana sotuvchisi",
+        "country": "Cuba",
+        "rating": 3,
+        "quote": "Promolecules sport oziqlanishiga yangicha qiyofa olib kiradi. Mahsulotlar assortimenti qiziqarli va bozorimizdagi ishtirokini kengaytirish imkoniyati mavjud."
+      },
+      {
+        "name": "Mohammed Rashid",
+        "role": "Sport qo‘shimchalari ulgurji savdo hamkori",
+        "country": "Abu Dhabi, UAE",
+        "rating": 5,
+        "quote": "Brendning professional bozordagi o‘rni va turli qo‘shimchalardan iborat assortimenti uni sport oziqlanishi sanoati uchun qiziqarli tanlovga aylantiradi."
+      },
+      {
+        "name": "João Santos",
+        "role": "Sport oziqlanishi chakana sotuvchisi",
+        "country": "Portugal",
+        "rating": 4,
+        "quote": "Promolecules yuqori natijalarga yo‘naltirilgan kuchli brend qiyofasini qiziqarli mahsulot tanlovi bilan uyg‘unlashtiradi. Zamonaviy sport oziqlanishiga bo‘lgan yondashuvini qadrlaymiz."
+      },
+      {
+        "name": "Daniel Foster",
+        "role": "Fitnes oziqlanishi distribyutori",
+        "country": "USA",
+        "rating": 5,
+        "quote": "Yuqori natijalarga mo‘ljallangan qo‘shimchalarning xilma-xilligi va mahsulotlarning o‘ziga xos joylashtirilishi Promolecules brendini raqobatbardosh sport oziqlanishi toifasida jozibador qiladi."
+      },
+      {
+        "name": "Ricardo Ferreira",
+        "role": "Sport qo‘shimchalari distribyutsiyasi bo‘yicha hamkor",
+        "country": "Brazil",
+        "rating": 3,
+        "quote": "Brend qiziqarli mahsulotlar assortimentiga va yuqori natijalarga aniq yo‘naltirilgan qiyofaga ega. Uning kelgusidagi rivojlanishini kuzatishni intiqlik bilan kutamiz."
+      },
+      {
+        "name": "William Thompson",
+        "role": "Sport qo‘shimchalari chakana sotuvchisi",
+        "country": "United Kingdom",
+        "rating": 4,
+        "quote": "Promolecules sport oziqlanishi bo‘yicha aniq qarashga ega. Mahsulotlar xilma-xilligi va premium brend taqdimoti uni qo‘shimchalar bozorida e’tiborga molik nomga aylantiradi."
+      }
+    ]
+  },
+  "videos": {
+    "title": [
+      {
+        "text": "HAQIQIY SPORTCHILAR."
+      },
+      {
+        "text": "HAQIQIY",
+        "mark": true
+      },
+      {
+        "text": "NATIJALAR."
+      }
+    ],
+    "subtitle": "Promolecules sport hamjamiyati ortidagi insonlar, mashg‘ulotlar va fidoyilik bilan tanishing.",
+    "items": []
+  },
+  "form": {
+    "eyebrow": "KELING, BIRGALIKDA RIVOJLANAMIZ",
+    "titleLine1": "DISTRIBUTOR",
+    "titleLine2": "BO‘LING",
+    "description": "Promolecules mahsulotlarini bozoringizga olib kirishga tayyormisiz? Biznesingiz haqidagi ma’lumotlarni yuboring, jamoamiz hamkorlik imkoniyatlarini muhokama qilish uchun siz bilan bog‘lanadi.",
+    "heading": "DISTRIBUTORLIK BO‘YICHA SO‘ROV",
+    "subheading": "Biznesingiz va sizni qiziqtirgan mahsulotlar haqida ma’lumot bering.",
+    "name": "TO‘LIQ ISM",
+    "namePlaceholder": "To‘liq ismingizni kiriting",
+    "phone": "TELEFON RAQAMI",
+    "phonePlaceholder": "Telefon raqamingizni kiriting",
+    "country": "MAMLAKAT",
+    "countryPlaceholder": "Mamlakatingizni tanlang yoki kiriting",
+    "business": "BIZNES NOMI",
+    "businessPlaceholder": "Biznesingiz nomini kiriting",
+    "email": "BIZNES ELEKTRON POCHTASI",
+    "emailPlaceholder": "Biznes elektron pochtangizni kiriting",
+    "products": "QIZIQTIRGAN MAHSULOTLARNI TANLANG",
+    "message": "QO‘SHIMCHA MA’LUMOT",
+    "messagePlaceholder": "Distribyutsiya tarmog‘ingiz, biznes tajribangiz va talablaringiz haqida yozing...",
+    "optional": "IXTIYORIY",
+    "submit": "SO‘ROVNI YUBORISH",
+    "sending": "YUBORILMOQDA...",
+    "success": "Qiziqishingiz uchun rahmat! Distributorlik bo‘yicha so‘rovingiz muvaffaqiyatli yuborildi. Jamoamiz tez orada siz bilan bog‘lanadi.",
+    "error": "So‘rovingizni yuborishda xatolik yuz berdi. Iltimos, qayta urinib ko‘ring.",
+    "phoneInvalid": "Iltimos, to‘g‘ri telefon raqamini kiriting.",
+    "productsRequired": "Iltimos, so‘rovni yuborishdan oldin kamida bitta mahsulotni tanlang."
+  },
+  "faq": {
+    "eyebrow": "KO‘PROQ MA’LUMOT KERAKMI?",
+    "titleLine1": "KO‘P SO‘RALADIGAN",
+    "titleLine2": "SAVOLLAR",
+    "subtitle": "Promolecules kompaniyasining rasmiy distribyutori bo‘lish haqida bilishingiz kerak bo‘lgan barcha ma’lumotlar.",
+    "ctaTitle": "Keyingi qadamni tashlashga tayyormisiz?",
+    "ctaText": "KELING, HAMKORLIKNI BOSHLAYMIZ.",
+    "ctaButton": "HOZIROQ ARIZA BERING",
+    "items": [
+      {
+        "q": "QANDAY QILIB PROMOLECULES’NING RASMIY DISTRIBUTORI BO‘LISH MUMKIN?",
+        "a": "Aloqa ma’lumotlaringiz, biznesingiz tafsilotlari, mamlakatingiz va sizni qiziqtirgan mahsulotlarni ko‘rsatib, distributorlik so‘rovnomasini to‘ldiring. Jamoamiz arizangizni ko‘rib chiqadi va keyingi bosqichlarni muhokama qilish uchun siz bilan bog‘lanadi."
+      },
+      {
+        "q": "KIMLAR DISTRIBUTORLIK UCHUN ARIZA TOPSHIRISHI MUMKIN?",
+        "a": "Sport oziqlanishiga qiziqqan qo‘shimchalar sotuvchilari, ulgurji savdogarlar, sport zallari egalari, fitnes bizneslari, importchilar va faoliyat yuritayotgan distribyutsiya kompaniyalari so‘rov yuborishlari mumkin."
+      },
+      {
+        "q": "QAYSI MAHSULOTLARNI DISTRIBYUTSIYA QILISHIM MUMKIN?",
+        "a": "Assortimentimizdan mashg‘ulotoldi qo‘shimchalari, sport natijalarini qo‘llab-quvvatlovchi mahsulotlar, termogenik qo‘shimchalar, gidratatsiya mahsulotlari, kreatin va boshqa sport oziqlanishi yechimlarini tanlashingiz mumkin. So‘rovnomada qiziqtirgan mahsulotlaringizni belgilang."
+      },
+      {
+        "q": "HINDISTONDAN TASHQARIDA TURIB HAM ARIZA TOPSHIRISHIM MUMKINMI?",
+        "a": "Ha. Xalqaro distribyutsiya bo‘yicha so‘rovlarni mamnuniyat bilan qabul qilamiz. Jamoamiz bozoringizdagi mavjud hamkorlik imkoniyatlarini baholashi uchun mamlakatingiz va biznesingiz haqidagi ma’lumotlarni yuboring."
+      },
+      {
+        "q": "ENG KAM BUYURTMA MIQDORI MAVJUDMI?",
+        "a": "Eng kam buyurtma miqdori va tijorat talablari mahsulot, bozor hamda distribyutsiya shartlariga bog‘liq. Hamkorlik jarayonida jamoamiz tegishli shartlarni muhokama qiladi."
+      },
+      {
+        "q": "MARKETING VA MAHSULOTLAR BO‘YICHA YORDAM OLAMANMI?",
+        "a": "Distribyutor hamkorlar hamkorlik shartlari doirasida mahsulot ma’lumotlari, brend materiallari va marketing yordami imkoniyatlarini jamoamiz bilan muhokama qilishlari mumkin."
+      },
+      {
+        "q": "ARIZA KO‘RIB CHIQISH JARAYONI QANCHA DAVOM ETADI?",
+        "a": "So‘rovingiz yuborilgach, jamoamiz biznes ma’lumotlaringizni ko‘rib chiqadi va keyingi qadamlar haqida siz bilan bog‘lanadi. Ko‘rib chiqish muddati bozor va biznes talablariga qarab farq qilishi mumkin."
+      },
+      {
+        "q": "DISTRIBYUTSIYA JAMOASI BILAN QANDAY BOG‘LANISH MUMKIN?",
+        "a": "Ushbu sahifadagi distributorlik so‘rovnomasini yuborish orqali jamoamiz bilan bog‘lanishingiz mumkin. Siz bilan qayta aloqa qilishimiz uchun aniq aloqa ma’lumotlarini kiriting."
+      }
+    ]
+  }
+}

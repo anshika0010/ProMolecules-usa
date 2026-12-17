@@ -7,9 +7,7 @@ import { SiFlipkart } from "react-icons/si";
 import MoreProducts from "./MoreProducts";
 import { useT } from "@/lib/i18n/client";
 
-// Cost2Cost logo (file lives in /public/c2c-logo-black.png)
 const C2CLogo = ({ size = 20 }) => (
-  // eslint-disable-next-line @next/next/no-img-element
   <img
     src="/c2c white.webp"
     alt="Cost2Cost"

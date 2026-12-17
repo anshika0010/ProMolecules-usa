@@ -179,14 +179,13 @@ export default function DistributorClient({ products = [] }) {
                   type="button"
                   onClick={() => setActiveProduct(p)}
                   aria-label={p.name}
-                  className="relative block w-full aspect-[4/3] bg-gradient-to-b from-[#1a1a1a] to-black overflow-hidden cursor-pointer"
+                  className="relative block w-full h-[250px] aspect-[4/3] bg-gradient-to-b from-[#1a1a1a] to-black overflow-hidden cursor-pointer"
                 >
                   <Image
                     src={p.featuredimg}
                     alt={p.name}
                     fill
-                    sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 75vw"
-                    className="object-cover transition-transform duration-500 hover:scale-105"
+                    className="w-full h-full transition-transform duration-500 hover:scale-105"
                   />
                 </button>
 
@@ -209,9 +208,8 @@ export default function DistributorClient({ products = [] }) {
                   type="button"
                   onClick={() => toggle(p.name)}
                   aria-pressed={isAdded}
-                  className={`border-t border-white/15 px-3 sm:px-4 py-3 flex items-center justify-between text-[11px] sm:text-xs font-extrabold uppercase tracking-wider transition-colors ${
-                    isAdded ? "bg-red-600 text-white" : "hover:bg-white/5"
-                  }`}
+                  className={`border-t border-white/15 px-3 sm:px-4 py-3 flex items-center justify-between text-[11px] sm:text-xs font-extrabold uppercase tracking-wider transition-colors ${isAdded ? "bg-red-600 text-white" : "hover:bg-white/5"
+                    }`}
                 >
                   {isAdded ? pt.added : pt.addToEnquiry}
                   {isAdded ? <Check size={16} /> : <Plus size={16} />}
@@ -444,9 +442,8 @@ function DistributorFaq({ data }) {
             return (
               <div
                 key={i}
-                className={`rounded-md border transition-colors ${
-                  isOpen ? "border-red-600 bg-[#111]" : "border-white/15 bg-[#0b0b0b] hover:border-white/30"
-                }`}
+                className={`rounded-md border transition-colors ${isOpen ? "border-red-600 bg-[#111]" : "border-white/15 bg-[#0b0b0b] hover:border-white/30"
+                  }`}
               >
                 <button
                   type="button"
@@ -867,11 +864,10 @@ function EnquiryForm({ form, products, selected, onToggle }) {
                       type="button"
                       onClick={() => onToggle(p.name)}
                       aria-pressed={on}
-                      className={`rounded border px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider transition-colors ${
-                        on
+                      className={`rounded border px-2.5 py-1 text-[10px] font-bold uppercase tracking-wider transition-colors ${on
                           ? "bg-red-600 border-red-600 text-white"
                           : "border-white/25 text-gray-300 hover:border-white"
-                      }`}
+                        }`}
                     >
                       {on ? "✓" : "+"} {p.name}
                     </button>

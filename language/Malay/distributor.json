@@ -1,0 +1,236 @@
+{
+  "hero": {
+    "eyebrow": "Program Rakan Kongsi Global",
+    "titleLine1": "Jadilah",
+    "titleLine2": "Pengedar",
+    "subtitle": "Bawakan produk pemakanan sukan Promolecules™ ke gimnasium dan kedai suplemen di bandar anda.",
+    "applyNow": "Mohon Sekarang",
+    "exploreProducts": "Terokai Produk"
+  },
+  "banner": "Jangan lepaskan peluang! Sertai Promolecules Sekarang",
+  "products": {
+    "heading": "Produk Kami",
+    "addToEnquiry": "Tambah ke Pertanyaan",
+    "added": "Ditambah",
+    "serving": "Hidangan",
+    "prev": "Produk Sebelumnya",
+    "next": "Produk Seterusnya",
+    "backToRange": "Kembali ke Senarai Produk",
+    "close": "Tutup",
+    "details": {
+      "father-of-insane": "Suplemen pra-senaman berkandungan perangsang tinggi yang direka untuk membekalkan tenaga luar biasa, fokus yang intensif dan prestasi senaman yang mantap. Tanyakan tentang perisa yang tersedia serta pilihan pesanan karton campuran.",
+      "warflex": "Suplemen pra-senaman berkandungan perangsang tinggi dengan formula sokongan testosteron, direka untuk sesi latihan intensif. Tanyakan tentang ketersediaan perisa dan pilihan pesanan pukal.",
+      "thermo-nuke-xt": "Formula termogenik canggih yang direka untuk menyokong matlamat pengurangan lemak, tenaga dan pengurusan selera makan. Tanyakan tentang saiz pek dan harga borong.",
+      "inopower-r": "Penggalak ATP tanpa perangsang yang direka untuk menyokong daya tahan dan prestasi senaman. Tanyakan tentang perisa yang tersedia dan kuantiti pesanan setiap karton.",
+      "hydrapump": "Gliserol cecair bersama elektrolit dan L-Citrulline dalam botol yang mengandungi 31 hidangan. Tanyakan tentang perisa yang tersedia serta pilihan pesanan karton campuran.",
+      "creatine-monohydrate": "Kreatina monohidrat tulen 100% untuk menyokong kekuatan, kuasa dan prestasi otot. Tanyakan tentang saiz pek yang tersedia dan harga pesanan pukal."
+    }
+  },
+  "brochure": {
+    "title": "Terokai Brosur Produk Kami",
+    "subtitle": "Lihat rangkaian lengkap suplemen kami, termasuk maklumat produk, ramuan dan formula yang memfokuskan prestasi.",
+    "view": "Lihat Brosur",
+    "download": "Muat Turun PDF",
+    "href": "/brochure/Promolecules_Catalog_Malay.pdf"
+  },
+  "claim": {
+    "eyebrow": "Komitmen Kami",
+    "titleLine1": "Prestasi Puncak dalam",
+    "titleLine2Start": "Setiap",
+    "titleLine2Highlight": "Sukatan",
+    "text": "Terlalu banyak suplemen pra-senaman memberikan hasil yang tidak konsisten dan mengandungi bahan pengisi yang tidak diperlukan dalam setiap hidangan. Promolecules menyingkirkan bahan pengisi tersebut dan menggunakan ramuan dengan dos yang dirumus secara saintifik untuk memaksimumkan prestasi. Formula kami direka untuk memberikan tenaga yang hebat, fokus yang lebih tajam, daya tahan yang lebih baik dan pam otot yang lebih tahan lama, supaya anda dapat memberikan prestasi terbaik dari set pertama hingga set terakhir."
+  },
+  "shift": {
+    "eyebrow": "Perubahan Biologi",
+    "titleStart": "Perubahan",
+    "titleHighlight": "Biologi",
+    "titleEnd": "",
+    "subtitle": "Tiga tahap khusus yang membantu anda bergerak daripada pemanasan badan ke prestasi puncak dan terus berlatih dengan lebih intensif sehingga sesi berakhir.",
+    "steps": [
+      {
+        "title": "Tenaga Segera dan Fokus Mental",
+        "text": "Rasai peningkatan tenaga senaman dan kejernihan mental dalam masa beberapa minit. Formula canggih kami membantu anda kekal fokus, bermotivasi dan berdisiplin serta bersedia untuk memberikan prestasi terbaik tanpa gangguan yang tidak perlu."
+      },
+      {
+        "title": "Kekuatan Maksimum dan Intensiti Senaman",
+        "text": "Tingkatkan tahap kekuatan, daya tahan dan intensiti latihan anda. Hadapi angkatan beban berat, senaman berintensiti tinggi dan sesi latihan yang mencabar dengan sokongan tenaga dan prestasi tambahan."
+      },
+      {
+        "title": "Prestasi Berpanjangan",
+        "text": "Nikmati tenaga yang berpanjangan, pam otot yang intensif dan tumpuan yang lebih baik sepanjang senaman. Formula ini direka untuk membantu anda berlatih lebih lama tanpa kejatuhan tenaga mendadak yang lazim dikaitkan dengan suplemen pra-senaman biasa."
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Kerjasama Global",
+    "titleLine1": "DIPERCAYAI OLEH",
+    "titleLine2": "RAKAN KONGSI GLOBAL",
+    "subtitle": "Membina rangkaian pengedaran yang lebih kukuh melalui produk berkualiti, kerjasama yang dipercayai dan minat bersama terhadap pemakanan sukan serta prestasi.",
+    "prev": "Testimoni Sebelumnya",
+    "next": "Testimoni Seterusnya",
+    "items": [
+      {
+        "name": "Michael Anderson",
+        "role": "Pengedar Pemakanan Sukan",
+        "country": "Amerika Syarikat",
+        "rating": 5,
+        "quote": "Promolecules menawarkan pendekatan tersendiri dalam bidang pemakanan sukan dan peningkatan prestasi. Portfolio produknya yang pelbagai serta identiti jenama yang kukuh membuka peluang menarik dalam pasaran kecergasan."
+      },
+      {
+        "name": "Ahmed Al Mansoori",
+        "role": "Peruncit Suplemen Kecergasan",
+        "country": "Dubai, Emiriah Arab Bersatu",
+        "rating": 4,
+        "quote": "Persembahan produk yang premium dan falsafah yang berfokus pada prestasi menjadikan Promolecules lebih menonjol. Kami menghargai komitmennya terhadap inovasi dan kualiti produk."
+      },
+      {
+        "name": "James Mitchell",
+        "role": "Rakan Kongsi Pengedaran Suplemen",
+        "country": "United Kingdom",
+        "rating": 5,
+        "quote": "Promolecules mempunyai identiti yang kukuh dalam industri pemakanan sukan. Formulasi khusus dan kepelbagaian produknya menjadikan jenama ini menarik bagi pengguna kecergasan yang serius."
+      },
+      {
+        "name": "Lucas Oliveira",
+        "role": "Pengedar Pemakanan Sukan",
+        "country": "Brazil",
+        "rating": 4,
+        "quote": "Kami menghargai visi Promolecules yang berteraskan prestasi. Portfolio produknya menawarkan pilihan menarik untuk atlet dan peminat kecergasan."
+      },
+      {
+        "name": "Carlos Rodríguez",
+        "role": "Peruncit Suplemen Kecergasan",
+        "country": "Cuba",
+        "rating": 3,
+        "quote": "Promolecules membawa identiti baharu dalam bidang pemakanan sukan dan peningkatan prestasi. Rangkaian produknya menarik dan mempunyai potensi untuk mengembangkan kehadirannya dalam pasaran kami."
+      },
+      {
+        "name": "Mohammed Rashid",
+        "role": "Rakan Kongsi Borong Suplemen",
+        "country": "Abu Dhabi, Emiriah Arab Bersatu",
+        "rating": 5,
+        "quote": "Kedudukan jenama yang profesional dan rangkaian suplemen yang pelbagai menjadikan Promolecules pilihan tambahan yang menarik dalam industri pemakanan sukan."
+      },
+      {
+        "name": "João Santos",
+        "role": "Peruncit Produk Pemakanan Sukan",
+        "country": "Portugal",
+        "rating": 4,
+        "quote": "Promolecules menggabungkan identiti berteraskan prestasi yang kukuh dengan pilihan produk yang menarik. Kami menghargai pendekatan moden jenama ini terhadap pemakanan sukan."
+      },
+      {
+        "name": "Daniel Foster",
+        "role": "Pengedar Pemakanan Kecergasan",
+        "country": "Amerika Syarikat",
+        "rating": 5,
+        "quote": "Kepelbagaian suplemen prestasi dan kedudukan jenama yang tersendiri menjadikan Promolecules jenama yang menarik dalam kategori pemakanan sukan yang kompetitif."
+      },
+      {
+        "name": "Ricardo Ferreira",
+        "role": "Rakan Kongsi Pengedaran Suplemen",
+        "country": "Brazil",
+        "rating": 3,
+        "quote": "Jenama ini mempunyai portfolio produk yang menarik dan identiti yang jelas berorientasikan prestasi. Kami menantikan perkembangan berterusannya."
+      },
+      {
+        "name": "William Thompson",
+        "role": "Peruncit Suplemen Sukan",
+        "country": "United Kingdom",
+        "rating": 4,
+        "quote": "Promolecules mempunyai visi yang jelas dalam bidang pemakanan sukan dan peningkatan prestasi. Kepelbagaian produk serta persembahan jenama yang premium menjadikannya nama yang menonjol dalam industri suplemen."
+      }
+    ]
+  },
+  "videos": {
+    "title": [
+      {
+        "text": "Suara"
+      },
+      {
+        "text": "Asli",
+        "mark": true
+      },
+      {
+        "text": "Daripada Atlet"
+      },
+      {
+        "text": "Sebenar",
+        "mark": true
+      }
+    ],
+    "subtitle": "Tiada skrip. Tiada pelakon berbayar. Hanya reaksi tulen daripada atlet, ahli bina badan dan peminat kecergasan yang berlatih menggunakan produk Promolecules.",
+    "items": [
+      {
+        "src": "/Videos/Father of all preworkouts.mp4",
+        "title": "Pelopor Semua Suplemen Pra-Senaman"
+      },
+      {
+        "src": "/Videos/Father of iNSANE GYM.mp4",
+        "title": "Father of Insane di Gimnasium"
+      },
+      {
+        "src": "/Videos/High stim for lifters.mp4",
+        "title": "Perangsang Tinggi untuk Pengangkat Berat"
+      }
+    ]
+  },
+  "form": {
+    "eyebrow": "Hubungi Kami",
+    "titleLine1": "Bawakan Kami ke",
+    "titleLine2": "Negara Anda",
+    "description": "Jalin kerjasama dengan Promolecules™ dan bawakan produk pemakanan sukan premium ke gimnasium serta kedai suplemen di kawasan anda.",
+    "heading": "Mulakan Hari Ini",
+    "subheading": "Isi borang di bawah dan pasukan kami akan menghubungi anda tidak lama lagi.",
+    "name": "Nama Penuh",
+    "namePlaceholder": "Masukkan nama anda",
+    "phone": "Nombor Telefon Bimbit",
+    "phonePlaceholder": "Masukkan nombor telefon bimbit anda",
+    "country": "Negara",
+    "countryPlaceholder": "Masukkan nama negara atau pilih daripada senarai",
+    "business": "Nama Perniagaan",
+    "businessPlaceholder": "Masukkan nama perniagaan anda",
+    "email": "E-mel",
+    "emailPlaceholder": "Masukkan alamat e-mel anda",
+    "products": "Produk yang Diminati",
+    "message": "Maklumat Tambahan",
+    "optional": "Pilihan",
+    "messagePlaceholder": "Taipkan pertanyaan atau permintaan anda",
+    "submit": "Hantar Permohonan dan Mulakan",
+    "sending": "Sedang Menghantar...",
+    "phoneInvalid": "Sila masukkan nombor telefon bimbit yang sah.",
+    "productsRequired": "Sila pilih sekurang-kurangnya satu produk yang diminati.",
+    "success": "Terima kasih! Pasukan kami akan menghubungi anda tidak lama lagi.",
+    "error": "Sesuatu telah berlaku. Sila cuba lagi atau e-mel kepada kami di info@promolecules.com."
+  },
+  "faq": {
+    "eyebrow": "Soalan Lazim",
+    "titleLine1": "Jawapan Pantas untuk",
+    "titleLine2": "Soalan Anda",
+    "subtitle": "Dapatkan jawapan kepada soalan lazim tentang menjadi rakan kongsi Promolecules.",
+    "items": [
+      {
+        "q": "Bagaimanakah saya boleh menjadi pengedar Promolecules?",
+        "a": "Isi borang pertanyaan pengedar dengan maklumat perniagaan anda. Pasukan kami akan menghubungi anda untuk membincangkan proses pendaftaran dan peluang perniagaan."
+      },
+      {
+        "q": "Berapakah kuantiti pesanan minimum (MOQ)?",
+        "a": "Kuantiti pesanan minimum mungkin berbeza mengikut produk dan lokasi. Hubungi pasukan kami untuk mengetahui keperluan pesanan bagi setiap produk."
+      },
+      {
+        "q": "Apakah margin keuntungan yang boleh saya jangkakan?",
+        "a": "Hubungi pasukan kami untuk mengetahui harga pengedar, margin keuntungan dan tawaran berdasarkan jumlah pesanan."
+      },
+      {
+        "q": "Bolehkah saya memesan pelbagai produk dan perisa sekali gus?",
+        "a": "Bincangkan pilihan pesanan campuran produk dan perisa dengan pasukan kami untuk membina inventori yang sesuai dengan keperluan pasaran tempatan anda."
+      },
+      {
+        "q": "Adakah Promolecules menyediakan sokongan pemasaran dan promosi?",
+        "a": "Pasukan kami boleh memberikan panduan tentang bahan pemasaran yang tersedia, kempen promosi dan maklumat pendidikan produk untuk membantu mengembangkan perniagaan anda."
+      }
+    ],
+    "ctaTitle": "Bersedia untuk berkembang bersama Promolecules?",
+    "ctaText": "Jadilah Pengedar Hari Ini.",
+    "ctaButton": "Mohon Sekarang"
+  }
+}
